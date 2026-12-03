@@ -1,0 +1,166 @@
+@use '../abstract' as *;
+//Post Thumbnail
+.radiushotel-post-card {
+
+    &.blog-grid .post-thumbnail-wrap {
+        margin-bottom: 20px;
+    }
+
+    .post-thumbnail-wrap {
+
+        position: relative;
+
+        img {
+            transition: 0.4s;
+            object-fit: cover;
+        }
+
+        &.post-single .video-wrapper {
+
+            padding-top: 68%;
+
+            video,
+            iframe {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        .slick-slide img {
+            width: 100%;
+            height: auto;
+        }
+
+        .post-thumbnail {
+            overflow: hidden;
+
+            &, img {
+                border-radius: var($btn_radius);
+            }
+        }
+
+        .post-thumbnail {
+            aspect-ratio: 10 / 6;
+        }
+
+        &.post-grid.thumbnail-gallery {
+            .rawadd-carousel {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+            }
+
+            .slick-list,
+            .slick-track {
+                height: 100%;
+            }
+
+            .slick-list .post-thumb-link,
+            .slick-list img {
+                position: static !important;
+            }
+        }
+
+        .post-thumbnail {
+            position: relative;
+            margin-bottom: 0;
+            display: flex;
+
+            &:before,
+            &:after {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0, 0, 0, .1);
+                z-index: 2;
+                transition: .4s;
+            }
+
+            &:after {
+                opacity: 0;
+            }
+
+            &:before {
+                opacity: 1;
+            }
+
+            .post-thumb-link {
+                width: 100%;
+                height: 100%;
+                z-index: 1;
+            }
+
+            video,
+            audio,
+            iframe {
+                width: 100%;
+                height: 100%;
+            }
+
+            .rawadd-popup-video {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                transition: 0.2s;
+                background: rgb(0 0 0 / 35%);
+                z-index: 9;
+                background: rgba(0, 0, 0, .6);
+                color: $white_color;
+
+                &:hover {
+                    color: $white_color;
+                    background: $primary_color;
+                }
+
+                i {
+                    margin-left: 4px;
+                    color: currentColor;
+                }
+            }
+
+            audio {
+                background: #f1f3f4;
+            }
+        }
+
+        &.post-grid .post-thumbnail img,
+        .post-thumbnail video,
+        .post-thumbnail audio,
+        .post-thumbnail iframe {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+    }
+
+
+    .article-inner-wrapper:hover .post-thumbnail::before {
+        opacity: 0;
+        transition-duration: 1s;
+    }
+
+    .article-inner-wrapper:hover .post-thumbnail::after {
+        opacity: 1;
+    }
+}
+// Raw Addons Pro playable video / audio thumbnails: hover in the theme accent.
+// Widget controls ({{WRAPPER}} .rawadd-media-thumb) still override this.
+.rawadd-media-thumb {
+    --rawadd-media-bg-hover: #{$primary_color};
+}

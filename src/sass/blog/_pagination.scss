@@ -1,0 +1,80 @@
+@use '../abstract' as *;
+.pagination-list {
+	list-style: none;
+	margin: 50px 0 0;
+	padding: 0;
+	display: flex;
+	gap: 5px;
+
+	li {
+		i {
+			font-size: 24px;
+		}
+
+		&.active {
+			a {
+				background-color: $primary_color;
+				color: $white_color;
+			}
+		}
+	}
+	a {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		height: 50px;
+		width: 50px;
+		font-size: 22px;
+		font-weight: normal;
+		color: $title_color;
+		background-color: $gray_light;
+		border-radius: 50%;
+		&:hover {
+			background-color: $primary_color;
+			color: $white_color;
+		}
+	}
+}
+.pagination-area-2 {
+	.pagination-list {
+		li {
+			a {
+				border-radius: var($btn_radius);
+			}
+		}
+	}
+}
+
+// Modern pagination
+.pagination-area .pagination-list {
+	gap: 8px;
+
+	a, span.current {
+		height: 44px;
+		min-width: 44px;
+		width: auto;
+		padding: 0 14px;
+		font-size: 15px;
+		font-weight: 600;
+		background-color: transparent;
+		border: 1px solid color-mix(in srgb, var(--radiushotel-title-color, #111) 10%, transparent);
+		border-radius: 12px;
+		transition: all .25s ease;
+
+		i {
+			font-size: 18px;
+		}
+
+		&:hover {
+			border-color: $title_color;
+			background-color: $title_color;
+			color: $body_bg_color; // Inverse: white in light mode, the page colour in dark.
+		}
+	}
+
+	li.active a {
+		border-color: $primary_color;
+		background-color: $primary_color;
+		color: $white_color;
+	}
+}

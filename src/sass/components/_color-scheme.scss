@@ -1,0 +1,92 @@
+@use '../abstract' as *;
+
+/*--------------------------------------------------------------
+# Light / dark switch (theme header, nav drawer, "Dark Mode Switch" widget)
+--------------------------------------------------------------*/
+.radiushotel-scheme-toggle {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 38px;
+	height: 38px;
+	margin: 0;
+	padding: 0;
+	border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+	border-radius: 50%;
+	background: transparent;
+	color: inherit;
+	line-height: 0;
+	cursor: pointer;
+	transition: border-color .2s ease, background-color .2s ease;
+
+	&:hover {
+		border-color: currentColor;
+		background: color-mix(in srgb, currentColor 8%, transparent);
+	}
+
+	&:focus-visible {
+		outline: 2px solid $primary_color;
+		outline-offset: 2px;
+	}
+
+	.ns-icon {
+		position: absolute;
+		width: 18px;
+		height: 18px;
+		transition: opacity .3s ease, transform .45s cubic-bezier(.2, .8, .2, 1);
+	}
+
+	// Light: show the moon (go dark). Dark: show the sun (go light).
+	.ns-sun {
+		opacity: 0;
+		transform: rotate(-90deg) scale(.6);
+	}
+}
+
+html[data-theme="dark"] .radiushotel-scheme-toggle {
+	.ns-moon {
+		opacity: 0;
+		transform: rotate(90deg) scale(.6);
+	}
+
+	.ns-sun {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.radiushotel-scheme-toggle .ns-icon {
+		transition: none;
+	}
+}
+
+/*--------------------------------------------------------------
+# Dark refinements the variables cannot express
+--------------------------------------------------------------*/
+html[data-theme="dark"] {
+	// Photos a touch quieter on a dark page; logos and icons left alone.
+	.post-thumbnail img,
+	.wp-post-image {
+		filter: brightness(.94);
+	}
+
+	// Form fields take the surface colour, not white.
+	input:not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+	select,
+	textarea {
+		background-color: $surface_color;
+		border-color: $border_color;
+		color: $title_color;
+	}
+
+	::placeholder {
+		color: $meta_color;
+	}
+}
+
+.radiushotel-scheme-toggle.ns-no-border {
+	border-color: transparent;
+}

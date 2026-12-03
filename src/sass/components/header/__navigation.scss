@@ -1,0 +1,268 @@
+@use '../../abstract' as *;
+
+/* Main Navigation
+***************************/
+.navigation-menu-wrap {
+    @media (min-width: 1350px) {
+        position: relative;
+    }
+    @media(max-width: 480px) {
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+.radiushotel-navigation {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    color: $menu_color;
+
+    .main-header-section & {
+        padding-left: 15px;
+        padding-right: 15px;
+        @media (max-width: 1024px) {
+            display: none;
+        }
+    }
+
+    ul.radiushotel-navbar {
+        padding: 0;
+        margin: 0;
+        display: flex;
+        align-items: center;
+
+        li img {
+            max-height: 40px !important;
+            width: auto;
+        }
+    }
+
+    ul li {
+        display: inline-flex;
+        flex-direction: row;
+        align-items: center;
+        position: relative;
+        margin-bottom: 0;
+        column-gap: 10px;
+    }
+
+
+    ul li a {
+        font-size: $base_fs;
+        font-weight: 600;
+        line-height: 22px;
+        color: currentColor;
+        text-decoration: none;
+        text-transform: capitalize;
+        padding: 26px 16px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        @media (max-width: 1199px) {
+            padding: 20px 15px;
+        }
+    }
+
+
+    ul li.current-menu-item > a,
+    ul li.current-menu-ancestor > a {
+        color: $primary_color;
+    }
+
+    ul.radiushotel-navbar > li > a:hover {
+        color: $primary_color;
+    }
+
+    ul.radiushotel-navbar li.current-menu-item > a,
+    ul.radiushotel-navbar li.current > a {
+        color: $primary_color;
+    }
+
+    /* #. Submenu */
+    ul > li > ul {
+        left: 0;
+        opacity: 0;
+        visibility: hidden;
+        position: absolute;
+        top: 100%;
+        z-index: 10;
+        padding: 0;
+        width: $dropdown_width;
+        text-align: left;
+        @include safe_border_radius($btn_radius, 2px);
+        background-color: $surface_color;
+        transition: transform .3s cubic-bezier(.175, .885, .32, 1.275);
+        box-shadow: 0 0 2.1875rem 0 var(--radiushotel-tr-1);
+    }
+
+    ul > li > ul {
+        visibility: hidden;
+        opacity: 0;
+    }
+
+    ul > li:hover > ul {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    ul li ul li ul {
+        left: 100%;
+        top: 0;
+        width: $dropdown_width;
+    }
+
+    ul li ul li {
+        display: block;
+        border-bottom: none;
+        border-left: none;
+    }
+
+    ul li ul li:last-child {
+        padding-bottom: 0;
+        margin-bottom: 0;
+    }
+
+    ul li ul li a {
+        position: relative;
+        color: $body_color;
+        text-transform: inherit;
+        padding: 5px 24px 5px 24px;
+        z-index: 2;
+        font-size: 14px;
+    }
+
+    ul li ul li:hover > a {
+        color: $primary_light;
+    }
+
+    ul li ul li:hover > a:before {
+        opacity: 1;
+        visibility: visible;
+        left: 20px;
+    }
+
+    ul li ul li:hover > a {
+        color: $primary_color;
+    }
+
+    ul li ul li:first-child {
+        margin-top: 12px;
+    }
+
+    ul li ul li:last-child {
+        margin-bottom: 12px;
+    }
+
+    ul > li:not(.mega-menu) li:hover > ul {
+        margin-top: -12px;
+    }
+
+    /*Menu hover effect*/
+    ul.radiushotel-navbar li ul.dropdown-menu li:last-child:after {
+        border-bottom: none;
+    }
+
+    ul.radiushotel-navbar li ul.dropdown-menu li a:hover {
+        color: $primary_color;
+    }
+
+    > ul li.page_item_has_children > a:after,
+    > ul li.menu-item-has-children > a:after {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border: 1px solid var(--radiushotel-primary-color);
+        display: inline-block;
+        transform: rotate(45deg) translate(1px, -4px);
+        border-left: none;
+        border-top: none;
+        margin-left: 8px;
+        @include transition_default();
+    }
+
+    .caret i {
+        transition: fill 0.4s;
+        display: block;
+        opacity: .8;
+    }
+
+    .dropdown-menu .caret {
+        position: absolute;
+        top: 50%;
+        right: 24px;
+        transform: translateY(-50%);
+    }
+
+    .dropdown-menu .caret i {
+        transform: rotate(-90deg) scale(.9);
+    }
+}
+
+//Navigation offset change if it try to cross the body width
+.radiushotel-navbar li > .dropdown-menu li {
+    &.dropdown-inverse .dropdown-menu {
+        left: auto;
+        right: 100%;
+        min-width: 195px;
+        transition: all .2s;
+    }
+
+    &.dropdown-inverse:hover .dropdown-menu {
+        margin-right: -5px;
+    }
+}
+
+//Some common css for main menu and offcanvas menu
+
+.navigation-menu-wrap {
+    .tit {
+        font-size: 11px;
+        line-height: 1;
+        display: inline-block;
+        position: absolute;
+        right: -18px;
+        top: -14px;
+        background: #ff0053;
+        color: #fff;
+        border-radius: 30px;
+        font-weight: 400;
+        padding: 3px 7px;
+        &.feature {
+            background: #e91e63; // Vibrant pink
+        }
+
+        &.pro {
+            background: #ff0053; // Deep purple (premium feel)
+        }
+
+        &.new {
+            background: #4caf50; // Fresh green (trustworthy & modern)
+        }
+
+        &.hot {
+            background: #ff5722; // Bright orange-red (energetic)
+        }
+    }
+    .sub {
+        margin: 2px 0 0;
+        font-size: .8em;
+    }
+
+    .offcanvas-navigation .sub {
+        margin: 4px 0 0;
+    }
+
+    .menu-label-wrap {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        margin: 0;
+    }
+
+    .menu-label {
+        position: relative;
+    }
+}

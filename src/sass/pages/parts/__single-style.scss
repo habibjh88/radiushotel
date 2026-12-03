@@ -1,0 +1,347 @@
+@use '../../abstract' as *;
+.single {
+
+	.site-content {
+		--container-width: 1220px;
+	}
+
+	.post-thumbnail {
+		display: flex;
+
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+
+		.radiushotel-carousel {
+			max-width: 100%;
+			max-height: 100%;
+		}
+	}
+
+	.content-top-area {
+		.post-thumbnail-wrap {
+			margin-bottom: 36px;
+		}
+	}
+
+	.single-article-content {
+		@include safe_border_radius($btn_radius, 2px);
+		.post-thumbnail-wrap {
+			margin-bottom: 30px;
+		}
+
+		.separate-meta a {
+			padding: 0 14px;
+		}
+
+		.single-content {
+			background: $surface_color;
+		}
+
+		.entry-header {
+			.entry-title {
+				font-size: clamp(28px, 4vw, 36px);
+				line-height: 1.2;
+				margin-bottom: 24px;
+				color: $title_color;
+				font-weight: var(--radiushotel-heading-fw, 700);
+			}
+		}
+
+		.blog-post-meta {
+			font-size: 16px;
+			margin-bottom: 24px;
+		}
+
+		.entry-footer {
+			display: flex;
+			@media (max-width: 767px) {
+				flex-direction: column;
+				align-items: baseline !important;
+				gap: 20px;
+			}
+
+			.post-tags {
+				display: flex;
+				align-items: flex-start;
+				gap: 15px;
+			}
+
+			.post-footer-label {
+				font-weight: bold;
+				height: 34px;
+				display: inline-flex;
+				align-items: center;
+			}
+
+			.tag-links {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 7px;
+
+				.sp {
+					display: none;
+				}
+
+				a {
+					color: $body_color;
+					border-radius: var($btn_radius);
+					font-size: 14px;
+					min-height: 34px;
+					padding: 0 16px;
+					display: inline-flex;
+					justify-content: center;
+					align-items: center;
+					position: relative;
+					background: $gray_light;
+
+					&:hover {
+						background-color: $secondary_color;
+						color: $white_color;
+					}
+				}
+			}
+
+			.post-share {
+				display: flex;
+				align-items: center;
+				gap: 15px;
+			}
+
+			.social-share-list {
+				list-style: none;
+				margin: 0;
+				padding: 0;
+				display: flex;
+				align-items: center;
+				gap: 7px;
+
+				li {
+					margin-bottom: 0;
+				}
+
+				a {
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					font-size: $base_fs;
+					width: 36px;
+					height: 36px;
+					border: 1px solid $border_color;
+					border-radius: 50%;
+					color: $title_color;
+
+					[class*=radiushotel-icon] {
+						font-size: 13px;
+					}
+
+					svg {
+						color: currentColor;
+					}
+
+					&:hover {
+						background-color: $secondary_color;
+						color: $white_color;
+						border-color: $secondary_color;
+					}
+				}
+			}
+		}
+
+		.entry-wrapper {
+			padding-top: 0;
+		}
+	}
+
+}
+
+.author .author-info-wrapper {
+	margin-bottom: 60px;
+	margin-top: 0;
+	@media(min-width: 1199px) {
+		padding: 60px;;
+	}
+}
+
+.author-info-wrapper {
+	display: flex;
+	gap: 24px;
+	padding: 45px;
+	margin-top: 50px;
+	border-radius: var($site_radius);
+	background-color: $gray_light;
+
+	.author-image {
+		width: 110px;
+
+		img {
+			border-radius: 100%;
+		}
+	}
+
+	.author-description {
+		flex: 1;
+	}
+
+	.author-name {
+		font-size: 22px;
+		margin-bottom: 2px;
+		text-transform: capitalize;
+	}
+
+	.profile-info {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+		margin-bottom: 12px;
+		text-transform: capitalize;
+	}
+
+	.author-credentials {
+		margin-bottom: 8px;
+		color: $title_color;
+		font-weight: 500;
+		line-height: 1.5;
+	}
+
+	.author-expertise {
+		margin-bottom: 14px;
+		color: $meta_color;
+		font-size: 14px;
+
+		span {
+			margin-right: 4px;
+			color: $title_color;
+			font-size: 12px;
+			font-weight: 700;
+			letter-spacing: .08em;
+			text-transform: uppercase;
+		}
+	}
+
+	.author-bio {
+		margin-bottom: 18px;
+	}
+
+	.author-socials {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		align-items: center;
+		gap: 6px;
+
+		a {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 36px;
+			height: 36px;
+			background-color: $surface_color;
+			border: 1px solid $border_color;
+			border-radius: 50%;
+			color: $meta_color;
+
+			[class*=radiushotel-icon] {
+				font-size: 14px;
+			}
+
+			&:hover {
+				background-color: $secondary_color;
+				border: 1px solid transparent;
+				color: $white_color;
+
+				svg {
+					color: currentColor;
+				}
+			}
+		}
+	}
+}
+
+.wp-block-quote,
+.entry-content > blockquote {
+	border-left: 6px solid;
+	border-color: $primary_color;
+	color: $title_color;
+	margin: 30px 0;
+	padding-left: 30px;
+	font-size: 20px;
+	font-style: italic;
+	line-height: 1.5;
+
+	cite {
+		color: $title_color;
+		font-size: 17px;
+		font-weight: 700;
+	}
+
+	&.has-text-align-right {
+		padding-left: 0;
+		padding-right: 30px;
+		border-left: 0;
+		border-right: 6px solid;
+		border-color: $primary_color;
+	}
+
+	&.is-large,
+	&.is-style-large {
+		border-left: 6px solid $primary_color;
+		padding: 0 0 0 30px;
+	}
+
+	&.is-style-plain {
+		border: 0;
+		padding: 0;
+	}
+
+	> :last-child {
+		margin-bottom: 0;
+	}
+}
+
+.radiushotel-single-3,
+.radiushotel-single-4 {
+	.radiushotel-breadcrumb-wrapper {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		z-index: 10;
+
+		.banner-image {
+			opacity: 0;
+			visibility: hidden;
+		}
+	}
+}
+
+/* Archive heading, shown when the banner is turned off. */
+.archive-header {
+	margin: 0 0 32px;
+	padding: 0 0 22px;
+	border-bottom: 1px solid $border_color;
+
+	.archive-title {
+		margin: 0;
+		font-size: clamp(30px, 4vw, 44px);
+		line-height: 1.1;
+	}
+
+	.archive-description {
+		max-width: 680px;
+		margin-top: 10px;
+		color: $meta_color;
+
+		p:last-child {
+			margin-bottom: 0;
+		}
+	}
+
+	.nze-archive-follow {
+		margin-top: 16px;
+	}
+}

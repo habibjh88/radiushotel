@@ -1,0 +1,478 @@
+@use '../abstract' as *;
+
+/* Post Block
+===================================*/
+
+.blog-wrapper-row {
+    .blog-grid.sticky.sticky-full {
+        flex: 0 0 100%;
+        max-width: 100%;
+
+        .post-thumbnail-wrap.post-grid .post-thumbnail {
+            aspect-ratio: 10/5;
+        }
+    }
+}
+
+body.blog {
+    @media (min-width: 1400px) {
+        .radiushotel-post-card {
+            padding-left: 20px;
+            padding-right: 20px;
+            margin-bottom: 40px;
+        }
+        .blog-wrapper-row {
+            margin-left: -20px;
+            margin-right: -20px;
+        }
+    }
+}
+
+.radiushotel-post-card {
+    .separate-meta {
+        --separateMetaRadius: var(--radiushotel-btn-radius);
+    }
+
+
+
+    .article-inner-wrapper {
+        position: relative;
+        box-sizing: border-box;
+        border-radius: var($btn_radius);
+
+        .entry-content {
+            margin-top: .7em;
+        }
+    }
+
+    .entry-wrapper {
+        position: relative;
+        max-width: 100%;
+    }
+
+    &.col-lg-12,
+    &.col-12 {
+        margin-bottom: 50px;
+    }
+
+
+    &.sticky .entry-title {
+        font-size: clamp(22px, 2vw, 28px);
+    }
+
+    //Post Title
+    .entry-title {
+        font-size: clamp(20px, 2vw, 24px);
+        -ms-word-wrap: break-word;
+        word-wrap: break-word;
+        margin-bottom: .4em;
+
+
+        a {
+            color: $title_color;
+
+            &:hover {
+                color: $primary_color;
+            }
+        }
+    }
+
+    .entry-footer {
+        margin-top: 22px;
+        padding-bottom: 2px;
+    }
+
+    //&:hover .post-thumbnail-wrap:not(.thumbnail-gallery) img {
+    &:not(.single-article-content):hover .post-thumbnail-wrap img {
+        transform: scale(1.05);
+    }
+
+    //Read more button style
+    .post-read-more {
+        border-radius: var($btn_radius);
+        display: inline-flex;
+        justify-content: center;
+        gap: 10px;
+        padding: 9px 15px;
+        font-size: 12px;
+        font-weight: 500;
+        text-transform: uppercase;
+        background: $meta_color;
+        color: $white_color;
+
+        i {
+            font-size: 15px;
+        }
+
+        &:hover {
+            border-color: $secondary_color;
+            background-color: $secondary_color;
+            color: $white_color;
+        }
+
+        .more-btn-primary & {
+            background-color: $primary_color;
+            color: $white_color;
+
+            &:hover {
+                background-color: $secondary_color;
+            }
+        }
+
+
+        .more-btn-text & {
+            background: none;
+            border: none;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            padding: 0;
+            font-size: 14px;
+            color: var(--radiushotel-meta-color);
+
+            &:hover {
+                color: $primary_color;
+            }
+        }
+    }
+
+}
+
+
+/**
+** Blog Style
+*****************
+ */
+
+//Blog default - modern editorial card
+.radiushotel-post-card.blog-default {
+    --card-radius: 18px;
+    --card-inset: 10px;
+    --card-pad: 20px;
+    --card-line: color-mix(in srgb, var(--radiushotel-title-color, #111) 9%, transparent);
+    --card-muted: color-mix(in srgb, var(--radiushotel-title-color, #111) 58%, transparent);
+    margin-bottom: 30px;
+
+    .article-inner-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding: var(--card-inset);
+        background: $surface_color;
+        border: 1px solid var(--card-line);
+        border-radius: var(--card-radius);
+        transition: box-shadow .35s ease, transform .35s ease, border-color .35s ease;
+
+        &:hover {
+            box-shadow: 0 16px 36px -18px rgba(16, 24, 40, .12);
+        }
+    }
+
+    // Customizer: Blog > Card Hover Lift
+    &.card-hover-lift .article-inner-wrapper:hover {
+        transform: translateY(-4px);
+    }
+
+    // Thumbnail - inset with its own radius
+    .post-thumbnail-wrap:not(:has(img, video, iframe, audio, .rawadd-carousel)) {
+        display: none;
+    }
+
+    .post-thumbnail-wrap {
+        margin: 0;
+
+        .post-thumbnail {
+            aspect-ratio: 16 / 10;
+            border-radius: calc(var(--card-radius) - var(--card-inset));
+            overflow: hidden;
+
+            &::before,
+            &::after {
+                display: none;
+            }
+
+            img {
+                border-radius: 0;
+                transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+            }
+        }
+
+        .post-edit-link {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 3;
+        }
+    }
+
+    &:hover .post-thumbnail-wrap img {
+        transform: scale(1.04);
+    }
+
+    .entry-wrapper {
+        display: flex;
+        flex: 1 1 auto;
+        flex-direction: column;
+        padding: var(--card-pad) calc(var(--card-pad) - var(--card-inset) + 8px) calc(var(--card-pad) - var(--card-inset) + 6px);
+    }
+
+    // Eyebrow: featured badge + primary category
+    .card-eyebrow {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    // "Title Above Meta" category
+    .separate-meta {
+        position: relative;
+        z-index: 2;
+        margin: 0;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+
+        a {
+            color: var(--rawadd-cat-color, #{$primary_color});
+
+            &:hover {
+                color: $title_color;
+            }
+        }
+    }
+
+    .sticky-badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 10px;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        color: $white_color;
+        background: $primary_color;
+        border-radius: 100px;
+    }
+
+    // Stronger selector so plugin styles for `.entry-header .entry-title` can't override the card
+    .entry-header .entry-title {
+        margin: 0;
+        font-size: clamp(19px, 1.5vw, 21px);
+        font-weight: 700;
+        line-height: 1.38;
+        letter-spacing: -.015em;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+
+        a {
+            color: $title_color;
+            transition: color .2s ease;
+        }
+    }
+
+    &:hover .entry-header .entry-title a {
+        color: $primary_color;
+    }
+
+    // Whole card is clickable
+    .card-link::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        border-radius: var(--card-radius);
+    }
+
+    .entry-content {
+        margin-top: 10px;
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--card-muted);
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    // Footer: author + date / reading time + arrow
+    .card-footer {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 22px;
+    }
+
+    // Meta row - built by PostMeta, so every Customizer meta option applies
+    .card-footer .blog-post-meta {
+        position: relative;
+        z-index: 2;
+        min-width: 0;
+        font-size: 13px;
+        line-height: 1.4;
+        color: var(--card-muted);
+
+        ul {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 14px;
+        }
+
+        ul li {
+            display: inline-flex;
+            align-items: center;
+            margin: 0;
+            line-height: 1.4;
+
+            i {
+                margin-right: 6px;
+                color: var(--card-muted);
+                transform: none;
+            }
+        }
+
+        a {
+            color: var(--card-muted);
+
+            &:hover {
+                color: $primary_color;
+            }
+        }
+
+        li.author {
+            .meta-inner {
+                display: inline-flex;
+                align-items: center;
+            }
+
+            .prefix {
+                margin-right: 4px;
+            }
+
+            img {
+                width: 28px;
+                height: 28px;
+                margin: 0 8px 0 0;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+
+            a {
+                font-weight: 600;
+                color: $title_color;
+
+                &:hover {
+                    color: $primary_color;
+                }
+            }
+        }
+
+        li.edit-link {
+            display: none;
+        }
+    }
+
+    // Meta Style: Pipe - keep the theme's pipe, drop the extra gap
+    &.meta-style-pipe .card-footer .blog-post-meta ul {
+        gap: 6px 10px;
+    }
+
+    .card-more {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+        margin-left: auto;
+    }
+
+    .card-more-label {
+        font-size: 13px;
+        font-weight: 600;
+        color: $title_color;
+    }
+
+    .card-arrow {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border: 1px solid var(--card-line);
+        border-radius: 50%;
+        color: $title_color;
+        transition: background-color .3s ease, color .3s ease, border-color .3s ease, transform .3s ease;
+    }
+
+    &:hover .card-arrow {
+        color: $white_color;
+        background: $primary_color;
+        border-color: $primary_color;
+        transform: rotate(45deg);
+    }
+
+    // Featured (sticky) post - hero card
+    &.sticky {
+        --card-pad: clamp(24px, 3vw, 40px);
+
+        .article-inner-wrapper {
+            padding: var(--card-inset);
+            background: $surface_color;
+        }
+
+        .post-thumbnail-wrap {
+            margin: 0;
+        }
+
+        .entry-header .entry-title {
+            font-size: clamp(24px, 2.6vw, 34px);
+            line-height: 1.2;
+            letter-spacing: -.025em;
+        }
+
+        .entry-content {
+            font-size: 16px;
+            -webkit-line-clamp: 4;
+            max-width: 62ch;
+        }
+
+        @media (min-width: 992px) {
+            &.sticky-full {
+                .article-inner-wrapper:has(.post-thumbnail-wrap img) {
+                    flex-direction: row;
+                    align-items: stretch;
+
+                    .post-thumbnail-wrap {
+                        flex: 0 0 55%;
+                        max-width: 55%;
+
+                        .post-thumbnail {
+                            height: 100%;
+                            min-height: 340px;
+                            aspect-ratio: auto;
+                        }
+                    }
+
+                    .entry-wrapper {
+                        justify-content: center;
+                        padding: var(--card-pad);
+                    }
+
+                    .card-footer {
+                        margin-top: 0;
+                        padding-top: 28px;
+                    }
+                }
+            }
+        }
+    }
+}

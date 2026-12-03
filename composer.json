@@ -1,0 +1,33 @@
+{
+  "name": "radiushotel/radiushotel",
+  "description": "radiushotel WordPress Starter Theme for developers",
+  "keywords": [
+    "WordPress",
+    "Theme",
+    "Starter"
+  ],
+  "homepage": "https://github.com/radiushotel",
+  "license": "GPL-3.0",
+  "version": "4.0.0",
+  "authors": [
+    {
+      "name": "radiushotel",
+      "email": "support@radiushotel.com",
+      "homepage": "https://radiushotel.com",
+      "role": "Developer"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "RadiusHotel\\": "./inc"
+    },
+    "files": [
+      "./inc/template-tags.php"
+    ]
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": false
+    }
+  }
+}

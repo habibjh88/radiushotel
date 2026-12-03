@@ -1,0 +1,22 @@
+/*
+Theme Name:   RadiusHotel Child
+Theme URI:    https://radiushotel.com/demo/wordpress/themes/radiushotel
+Description:  Child theme for RadiusHotel. Put your own CSS, PHP and template changes here, so updates to RadiusHotel never overwrite them.
+Author:       radiushotel
+Author URI:   https://radiushotel.com
+Template:     radiushotel
+Version:      1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License:      GNU General Public License v2 or later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  radiushotel-child
+*/
+
+/*
+ * Your custom CSS goes below. It loads after RadiusHotel's styles and the Customizer
+ * colours, so rules here win without !important.
+ *
+ * Example:
+ * .entry-title { letter-spacing: -0.01em; }
+ */

@@ -1,0 +1,33 @@
+<wpml-config>
+    <admin-texts>
+        <key name="radiushotel">
+            <key name="radiushotel_phone" />
+            <key name="radiushotel_email" />
+            <key name="radiushotel_website" />
+            <key name="radiushotel_contact_address" />
+            <key name="radiushotel_get_login_label" />
+            <key name="radiushotel_header_button_label" />
+            <key name="radiushotel_contact_info_label" />
+            <key name="radiushotel_follow_us_label" />
+            <key name="radiushotel_about_label" />
+            <key name="radiushotel_about_text" />
+            <key name="radiushotel_footer_labels" />
+            <key name="radiushotel_ready_label" />
+            <key name="radiushotel_contact_button_text" />
+            <key name="radiushotel_blog_labels" />
+            <key name="radiushotel_author_prefix" />
+            <key name="radiushotel_tags_label" />
+            <key name="radiushotel_social" />
+            <key name="radiushotel_blog_read_more" />
+            <key name="radiushotel_error_heading" />
+            <key name="radiushotel_error_text" />
+            <key name="radiushotel_error_button_text" />
+            <key name="radiushotel_footer_copyright" />
+            <key name="radiushotel_post_related_title" />
+        </key>
+    </admin-texts>
+	<custom-fields>
+       <custom-field action="translate">skill_name</custom-field>
+       <custom-field action="translate">skill_value</custom-field>
+   </custom-fields>
+</wpml-config>

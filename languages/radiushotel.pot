@@ -1,0 +1,2455 @@
+# Copyright (C) 2026 RadiusHotel Theme
+# This file is distributed under the same license as the RadiusHotel Theme package.
+msgid ""
+msgstr ""
+"Project-Id-Version: RadiusHotel Theme\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03 05:55+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. translators: 1: Comments count.
+#: ../comments.php:40
+msgid "%d Comment"
+msgid_plural "%d Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../comments.php:61
+msgid "Comment navigation"
+msgstr ""
+
+#: ../comments.php:67
+msgid "Older Comments"
+msgstr ""
+
+#: ../comments.php:68
+msgid "Newer Comments"
+msgstr ""
+
+#: ../comments.php:82
+msgid "Comments are closed."
+msgstr ""
+
+#: ../header.php:68
+msgid "Type your search........"
+msgstr ""
+
+#. translators: %s: menu location name
+#: ../inc/template-tags.php:210
+msgid "Add %s Menu"
+msgstr ""
+
+#: ../inc/template-tags.php:213
+msgid "Home"
+msgstr ""
+
+#: ../inc/template-tags.php:1059
+msgid "Pingback:"
+msgstr ""
+
+#. translators: 1: date, 2: time
+#: ../inc/template-tags.php:1089
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: ../inc/template-tags.php:1096
+msgid "Edit"
+msgstr ""
+
+#: ../inc/template-tags.php:1106
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: ../inc/template-tags.php:1122
+msgid "Reply"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:52, ../inc/Api/Customizer/Sections/ColorSite.php:50
+msgid "Primary Color"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:57, ../inc/Api/Customizer/Sections/ColorSite.php:69
+msgid "Secondary Color"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:62
+msgid "Yellow Color"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:67
+msgid "Dark gray"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:72
+msgid "light gray"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:77
+msgid "white"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:85
+msgid "Small"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:90
+msgid "Normal"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:95
+msgid "Large"
+msgstr ""
+
+#: ../inc/Api/Gutenberg.php:100
+msgid "Huge"
+msgstr ""
+
+#: ../inc/Core/Sidebar.php:36
+msgctxt "Widget Name"
+msgid "%s"
+msgstr ""
+
+#: ../inc/Custom/ColorScheme.php:51, ../inc/Custom/ColorScheme.php:81
+msgid "Switch to dark mode"
+msgstr ""
+
+#: ../inc/Custom/ColorScheme.php:52
+msgid "Switch to light mode"
+msgstr ""
+
+#: ../inc/Custom/MenuMeta.php:58
+msgid "Make as Mega Menu"
+msgstr ""
+
+#: ../inc/Custom/MenuMeta.php:62
+msgid "Choose Mega Menu"
+msgstr ""
+
+#: ../inc/Custom/MenuMeta.php:63
+msgid "Mega menu"
+msgstr ""
+
+#: ../inc/Custom/MenuMeta.php:64
+msgid "Mega menu - Hide Col Title"
+msgstr ""
+
+#: ../inc/Custom/MenuMeta.php:79
+msgid "Query String"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:35, ../inc/Helpers/Fns.php:361
+msgid "Facebook"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:39
+msgid "Twitter"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:43, ../inc/Helpers/Fns.php:363
+msgid "Linkedin"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:47, ../inc/Helpers/Fns.php:366
+msgid "Youtube"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:51, ../inc/Helpers/Fns.php:364
+msgid "Pinterest"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:55
+msgid "Instagram"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:59
+msgid "Skype"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:63
+msgid "TikTok"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:76
+msgid "Choose Sidebar"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:100
+msgid "Style"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:291, ../inc/Api/Customizer/Sections/Blog.php:45, ../inc/Api/Customizer/Sections/Blog.php:52, ../inc/Api/Customizer/Sections/Blog.php:122
+msgid "Default From Theme"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:292
+msgid "Border Style"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:293
+msgid "Before Dash ( — )"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:294
+msgid "Before Dash with BG ( — )"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:295
+msgid "After Pipe ( | )"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:339, ../inc/Api/Customizer/Sections/ZControllerExample.php:208
+msgid "Author"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:340, ../inc/Api/Customizer/Sections/ZControllerExample.php:209
+msgid "Date"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:341, ../inc/Api/Customizer/Sections/ZControllerExample.php:210
+msgid "Category"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:342, ../inc/Api/Customizer/Sections/ZControllerExample.php:211
+msgid "Tag"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:343, ../inc/Api/Customizer/Sections/ZControllerExample.php:212
+msgid "Comment"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:347
+msgid "Reading"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:348
+msgid "Views"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:362
+msgid "Twitter X"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:365
+msgid "Whatsapp"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:425
+msgid "Main Sidebar"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:430
+msgid "Single Sidebar"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:435
+msgid "Page Sidebar"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:447
+msgid "WooCommerce Archive Sidebar"
+msgstr ""
+
+#: ../inc/Helpers/Fns.php:452
+msgid "WooCommerce Single Sidebar"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:295
+msgid "Install Required Plugins"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:296
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: ../inc/Lib/class-tgm-plugin-activation.php:298
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: ../inc/Lib/class-tgm-plugin-activation.php:300
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:301
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:302
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:308
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:314
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:320
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:326
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:332
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:338
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:343
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:348
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:353
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:354, ../inc/Lib/class-tgm-plugin-activation.php:795, ../inc/Lib/class-tgm-plugin-activation.php:2501, ../inc/Lib/class-tgm-plugin-activation.php:3548
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:355, ../inc/Lib/class-tgm-plugin-activation.php:3127
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:356, ../inc/Lib/class-tgm-plugin-activation.php:2920
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: ../inc/Lib/class-tgm-plugin-activation.php:358
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: ../inc/Lib/class-tgm-plugin-activation.php:360
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: ../inc/Lib/class-tgm-plugin-activation.php:362
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:363
+msgid "Dismiss this notice"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:364
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:365
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:490
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:491
+msgid "Update Required"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:905
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:905, ../inc/Lib/class-tgm-plugin-activation.php:902
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:902
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:1089, ../inc/Lib/class-tgm-plugin-activation.php:2916
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: ../inc/Lib/class-tgm-plugin-activation.php:1950
+msgid "TGMPA v%s"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2241
+msgid "Required"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2244
+msgid "Recommended"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2260
+msgid "WordPress Repository"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2263
+msgid "External Source"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2266
+msgid "Pre-Packaged"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2283
+msgid "Not Installed"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2289
+msgid "Active"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2287
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2301
+msgid "Update recommended"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2298
+msgid "Requires Update"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2295
+msgid "Required Update not Available"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: ../inc/Lib/class-tgm-plugin-activation.php:2310
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: ../inc/Lib/class-tgm-plugin-activation.php:2356
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: ../inc/Lib/class-tgm-plugin-activation.php:2360
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: ../inc/Lib/class-tgm-plugin-activation.php:2364
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: ../inc/Lib/class-tgm-plugin-activation.php:2368
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2450
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2458
+msgid "Installed version:"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2466
+msgid "Minimum required version:"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2478
+msgid "Available version:"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2501
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2515
+msgid "Plugin"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2516
+msgid "Source"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2517
+msgid "Type"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2521
+msgid "Version"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2522
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: ../inc/Lib/class-tgm-plugin-activation.php:2576
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: ../inc/Lib/class-tgm-plugin-activation.php:2582
+msgid "Activate %2$s"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2571
+msgid "Install %2$s"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2652
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2685
+msgid "Install"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2691
+msgid "Update"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2694
+msgid "Activate"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2727
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2725
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2770
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2768
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2876
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:2902
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:3126
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: ../inc/Lib/class-tgm-plugin-activation.php:3469
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: ../inc/Lib/class-tgm-plugin-activation.php:3471
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:3483
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: ../inc/Lib/class-tgm-plugin-activation.php:3485
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:3486
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: ../inc/Lib/class-tgm-plugin-activation.php:3488
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:3475
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:3477
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:3478
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:3480
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../inc/Lib/class-tgm-plugin-activation.php:3466
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: ../inc/Modules/Breadcrumb.php:86
+msgid "Breadcrumbs"
+msgstr ""
+
+#: ../inc/Modules/Breadcrumb.php:122
+msgid "Error 404"
+msgstr ""
+
+#. translators: %s: tag name
+#: ../inc/Modules/Breadcrumb.php:226
+msgid "Posts tagged &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: %s: author name
+#: ../inc/Modules/Breadcrumb.php:269
+msgid "Author: %s"
+msgstr ""
+
+#. translators: %s: search term
+#: ../inc/Modules/Breadcrumb.php:298
+msgid "Search results for &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: %d: page number
+#: ../inc/Modules/Breadcrumb.php:308
+msgid "Page %d"
+msgstr ""
+
+#. translators: used comment as singular and plular
+#: ../inc/Modules/PostMeta.php:44
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %1$s is the prefix, %2$s is the author's byline.
+#: ../inc/Modules/PostMeta.php:107
+msgid "%1$s %2$s"
+msgstr ""
+
+#: ../inc/Modules/PostMeta.php:199
+msgid ", "
+msgstr ""
+
+#: ../inc/Modules/TgmConfig.php:42
+msgid "Breadcrumb NavXT"
+msgstr ""
+
+#: ../inc/Modules/TgmConfig.php:47
+msgid "Elementor Page Builder"
+msgstr ""
+
+#: ../inc/Modules/TgmConfig.php:52
+msgid "WP Fluent Forms"
+msgstr ""
+
+#: ../inc/Modules/TgmConfig.php:57
+msgid "One Click Demo Import"
+msgstr ""
+
+#: ../inc/Setup/Menus.php:33, ../inc/Api/Customizer/Sections/Banner.php:59
+msgid "Primary"
+msgstr ""
+
+#: ../inc/Setup/Menus.php:34
+msgid "Topbar Menu"
+msgstr ""
+
+#: ../inc/Setup/Setup.php:137
+msgid "Compressed SVG (.svgz) files are not allowed."
+msgstr ""
+
+#: ../inc/Setup/Setup.php:144
+msgid "The SVG file could not be read."
+msgstr ""
+
+#: ../inc/Setup/Setup.php:161
+msgid "This SVG contains scripts or other unsafe code and was not uploaded."
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:21
+msgid "Left Sidebar"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:22
+msgid "Right Sidebar"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:39, ../inc/Api/Customizer/Sections/ZControllerExample.php:151
+msgid "Choose Layout"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:49, ../inc/Api/Customizer/Sections/Footer.php:59, ../inc/Api/Customizer/Sections/Header.php:65
+msgid "Full Width"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:60
+msgid "Choose a Sidebar"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:67
+msgid "Page Background Image"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:68
+msgid "Upload Background Image"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:69
+msgid "Background Image"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:74
+msgid "Page Background Color"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:75, ../inc/Traits/LayoutControlsTraits.php:155
+msgid "Inter Background Color"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:80
+msgid "Header Settings"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:86
+msgid "Top Bar"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:89, ../inc/Traits/LayoutControlsTraits.php:106, ../inc/Traits/LayoutControlsTraits.php:117, ../inc/Traits/LayoutControlsTraits.php:128, ../inc/Traits/LayoutControlsTraits.php:139
+msgid "--Default--"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:90, ../inc/Traits/LayoutControlsTraits.php:107, ../inc/Traits/LayoutControlsTraits.php:129, ../inc/Traits/LayoutControlsTraits.php:140
+msgid "On"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:91, ../inc/Traits/LayoutControlsTraits.php:108, ../inc/Traits/LayoutControlsTraits.php:130, ../inc/Traits/LayoutControlsTraits.php:141
+msgid "Off"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:98
+msgid "Banner Settings"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:104, ../inc/Api/Customizer/Sections/Banner.php:47
+msgid "Banner Visibility"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:115
+msgid "Banner Layout"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:118
+msgid "Layout 1"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:119
+msgid "Layout 2"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:126, ../inc/Api/Customizer/Sections/Banner.php:128
+msgid "Banner Title"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:137, ../inc/Api/Customizer/Sections/Banner.php:134
+msgid "Banner Breadcrumb"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:147, ../inc/Traits/LayoutControlsTraits.php:149
+msgid "Banner Image"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:148, ../inc/Api/Customizer/Sections/Banner.php:80
+msgid "Upload Banner Image"
+msgstr ""
+
+#: ../inc/Traits/LayoutControlsTraits.php:154, ../inc/Api/Customizer/Sections/ColorBanner.php:48
+msgid "Banner Background Color"
+msgstr ""
+
+#: ../inc/Traits/SingletonTraits.php:45, ../inc/Traits/SingletonTraits.php:54
+msgid "Cheatin&#8217; huh?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:42
+msgid "Header"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:43
+msgid "RadiusHotel Header"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:48, ../inc/Api/Customizer/Sections/ZControllerExample.php:236, ../inc/Api/Customizer/Sections/ZControllerExample.php:249
+msgid "Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:49
+msgid "RadiusHotel Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:54
+msgid "Colors"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:55
+msgid "RadiusHotel Color Settings"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:60
+msgid "Layout Settings"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:61
+msgid "RadiusHotel Layout Settings"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:66
+msgid "Contact & Socials"
+msgstr ""
+
+#: ../inc/Api/Customizer/Pannels.php:67
+msgid "RadiusHotel Contact & Socials"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:320
+msgid "Image"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:332, ../inc/Framework/Customize/FieldManager.php:337
+msgid "Select"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:333
+msgid "Change"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:334, ../inc/Api/Customizer/Sections/Banner.php:56, ../inc/Api/Customizer/Sections/Blog.php:150, ../inc/Api/Customizer/Sections/General.php:117
+msgid "Default"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:335
+msgid "Remove"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:336
+msgid "No file selected"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:338
+msgid "Choose"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:541
+msgid "Please select..."
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:597
+msgid "Select Post"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:693
+msgid "Add Item"
+msgstr ""
+
+#: ../inc/Framework/Customize/FieldManager.php:719
+msgid "Add Gallery"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:30
+msgid "Banner - Breadcrumb"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:31
+msgid "Banner Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:53
+msgid "Banner Color Mode"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:57, ../inc/Api/Customizer/Sections/ColorDark.php:51
+msgid "Dark"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:58, ../inc/Api/Customizer/Sections/ColorDark.php:50
+msgid "Light"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:66
+msgid "Banner Alignment"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:69
+msgid "Alignment Default"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:70
+msgid "Alignment Left"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:71
+msgid "Alignment Center"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:72
+msgid "Alignment right"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:79
+msgid "Banner Background Image"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:81
+msgid "Banner"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:100
+msgid "Banner Height (px)"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:101
+msgid "Height can be differ for transparent header."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:108
+msgid "Banner Padding Top (px)"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:115
+msgid "Banner Padding Bottom (px)"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:122
+msgid "Breadcrumb Settings"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:141
+msgid "Breadcrumb Border"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:148
+msgid "Use post thumbnail as background"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:156
+msgid "Breadcrumb Title"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Banner.php:165
+msgid " Title"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:31
+msgid "Blog Settings"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:32
+msgid "Blog Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:46, ../inc/Api/Customizer/Sections/Blog.php:53
+msgid "Grid 1 - Classic"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:47, ../inc/Api/Customizer/Sections/Blog.php:56
+msgid "List 1 - Classic"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:54
+msgid "Grid 2 - Boxed"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:55
+msgid "Grid 3 - Overlay"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:57
+msgid "List 2 - Boxed"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:58
+msgid "List 3 - Alternating"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:65, ../inc/Api/Customizer/Sections/BlogSingle.php:70
+msgid "Visibility Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:70, ../inc/Api/Customizer/Sections/BlogSingle.php:75
+msgid "Meta Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:76
+msgid "Title Above Meta Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:81
+msgid "Entry Content Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:87
+msgid "Read More Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:93
+msgid "Enable Different Category Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:99
+msgid "Card Hover Lift"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:100
+msgid "Move the post card up on hover. Works for the default blog style."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:110
+msgid "Blog Style"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:111
+msgid "This option works only for blog layout"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:118
+msgid "Grid Column"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:119
+msgid "Columns on large screens for grid styles. List styles show one post per row."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:123
+msgid "1 Column"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:124
+msgid "2 Column"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:125
+msgid "3 Column"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:126
+msgid "4 Column"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:127
+msgid "5 Column"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:133
+msgid "First Sticky Post Full Width"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:134
+msgid "Show the first sticky post in one column. When off, it follows the grid column."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:140
+msgid "Content Limit"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:146
+msgid "Pagination Style"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:147
+msgid "This option works only for blog pagination style"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:151, ../inc/Api/Customizer/Sections/ZControllerExample.php:278
+msgid "Style 2"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:157
+msgid "Enable Masonry Layout"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:162
+msgid "Post Meta Settings"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:167, ../inc/Api/Customizer/Sections/BlogSingle.php:57
+msgid "Meta Style"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:174, ../inc/Api/Customizer/Sections/Blog.php:176, ../inc/Api/Customizer/Sections/BlogSingle.php:49, ../inc/Api/Customizer/Sections/ZControllerExample.php:204, ../inc/Api/Customizer/Sections/ZControllerExample.php:205
+msgid "Choose Meta"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:175, ../inc/Api/Customizer/Sections/BlogSingle.php:48, ../inc/Api/Customizer/Sections/BlogSingle.php:108
+msgid "You can sort meta by drag and drop"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:184
+msgid "Thumbnail Gallery Settings"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:189
+msgid "Thumbnail Gallery Arrows ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:195
+msgid "Thumbnail Gallery Dots ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:200
+msgid "Thumbnail Gallery Fade ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:205
+msgid "Thumbnail Gallery Autoplay ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Blog.php:211
+msgid "Thumbnail Gallery Infinite ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:29
+msgid "Blog Single"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:30
+msgid "Blog Single Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:47
+msgid "Choose Single Meta"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:64
+msgid "Single Banner Title"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:65
+msgid "Post Details"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:81
+msgid "Above Meta Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:85
+msgid "Tag Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:89
+msgid "Share Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:93
+msgid "Author Profile Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:94
+msgid "The author box under each post, with the author's photo, bio and social links."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:99
+msgid "Caption Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:103
+msgid "Navigation Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:107
+msgid "Choose Share Media"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:109
+msgid "Choose Media"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:118
+msgid "Post Single Related Option"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:123
+msgid "Related Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:129
+msgid "Post Related Title"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:130
+msgid "Related Post"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:136
+msgid "Related Item Limit"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:143
+msgid "Query Type"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:144
+msgid "Post Query Type"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:147
+msgid "Posts in the same Categories"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:148
+msgid "Posts in the same Tags"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:149
+msgid "Posts by the same Author"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:156
+msgid "Sort Order"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:157
+msgid "Display Post Order"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:160
+msgid "Recent Posts"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:161
+msgid "Random Posts"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:162
+msgid "Last Modified Posts"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:163
+msgid "Most Commented posts"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/BlogSingle.php:164
+msgid "Most Viewed posts"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorBanner.php:30
+msgid "Banner / Breadcrumb Colors"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorBanner.php:31
+msgid "Banner Color Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorBanner.php:53
+msgid "Banner Overlay Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorBanner.php:62
+msgid "Link Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorBanner.php:67
+msgid "Link Hover Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorBanner.php:72
+msgid "Link Active Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorBanner.php:77, ../inc/Api/Customizer/Sections/ColorSite.php:89
+msgid "Title Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:29
+msgid "Dark Mode"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:30
+msgid "Let readers switch between light and dark, and choose the colours of the dark version."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:46
+msgid "Default Colour Scheme"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:47
+msgid "What a first-time reader sees. A reader who uses the switcher keeps their choice."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:52
+msgid "Follow the device setting"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:57
+msgid "Light / Dark Switcher"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:58
+msgid "Shows a switch in the theme header. Elementor headers use the \"Dark Mode Switch\" widget."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:64
+msgid "Dark Palette"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:68
+msgid "Page Background"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:73
+msgid "Surfaces"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:74
+msgid "Cards, menus, the search bar and other panels."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:79
+msgid "Light Grey Areas"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:80
+msgid "What is light grey in the light version: code blocks, tinted boxes."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:85
+msgid "Titles"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:90
+msgid "Body Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:95
+msgid "Meta Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorDark.php:100
+msgid "Borders"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:29
+msgid "Footer Colors"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:30
+msgid "Footer Color Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:46
+msgid "Main Footer"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:50
+msgid "Footer Background"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:54
+msgid "Footer Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:58
+msgid "Footer Link"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:62
+msgid "Footer Link - Hover"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:66
+msgid "Widget Title"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:70
+msgid "Input/List/Table Border Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:74
+msgid "Copyright Area"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:78
+msgid "Copyright Background"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:82
+msgid "Copyright Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:86
+msgid "Copyright Link"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorFooter.php:90
+msgid "Copyright Link - Hover"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:30
+msgid "Header Colors"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:31
+msgid "Header Color Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:48
+msgid "Default Menu"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:53
+msgid "Menu Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:58
+msgid "Menu Hover & Active Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:63
+msgid "Menu Wrapper Background"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:68
+msgid "Sub Menu Background Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:73
+msgid "Transparent Menu"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:78
+msgid "TR Menu Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:83
+msgid "TR Menu Hover & Active Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:88
+msgid "Others Style"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorHeader.php:93
+msgid "Menu Border Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorMouse.php:30
+msgid "Mouse Colors"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorMouse.php:31
+msgid "Mouser Color Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorMouse.php:48, ../inc/Api/Customizer/Sections/ColorSite.php:85
+msgid "Border Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorMouse.php:54
+msgid "Hovered color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:29
+msgid "Site Colors"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:30
+msgid "Site Color Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:46
+msgid "Site Ascent Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:54
+msgid "Primary Soft"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:58
+msgid "Primary Dark"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:62
+msgid "Primary Light"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:73
+msgid "Others Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:77
+msgid "Body BG Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:81
+msgid "Body Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:93
+msgid "Rating Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:97
+msgid "Button Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:101
+msgid "Button Text Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:105
+msgid "Meta Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:109
+msgid "Meta Light"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:113
+msgid "Gray # 1 - Light"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:118
+msgid "Gray # 2 - Slight Dark"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorSite.php:124
+msgid "Gray # 2 - Dark"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorTopbar.php:29
+msgid "Top Bar Colors"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorTopbar.php:30
+msgid "Top Bar Color Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorTopbar.php:48
+msgid "Topbar Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorTopbar.php:53
+msgid "Hover Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ColorTopbar.php:58
+msgid "Topbar Background"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Contact.php:29
+msgid "Contact Information"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Contact.php:30
+msgid "Contact Address Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Contact.php:46
+msgid "Phone"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Contact.php:51
+msgid "Email"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Contact.php:56
+msgid "Website"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Contact.php:61
+msgid "Address"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Contact.php:62, ../inc/Api/Customizer/Sections/Contact.php:68
+msgid "Enter company address here."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Contact.php:67
+msgid "About Us Content"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:28
+msgid "Error Page"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:29
+msgid "Error section."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:45
+msgid "Error Image"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:46
+msgid "Upload error image for your site."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:47
+msgid "Error image"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:52
+msgid "Error Heading"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:53
+msgid "Oops, something went wrong."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:58
+msgid "Error Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:59
+msgid "Sorry! This Page Is Not Available!"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:64
+msgid "Error Button Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Error.php:65
+msgid "Back To Home Page"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:29
+msgid "Footer"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:30
+msgid "Footer Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:47
+msgid "Footer Display"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:48
+msgid "Show footer display"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:55
+msgid "Footer Width"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:58, ../inc/Api/Customizer/Sections/Header.php:64
+msgid "Box Width"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:65
+msgid "Footer Max Width (PX)"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:66
+msgid "Enter a number greater than 992."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:72
+msgid "Sticky Footer"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:73
+msgid "Show footer at the top when scrolling down"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:78
+msgid "Copyright Social Icon"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:84
+msgid "Get Started Button"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:85
+msgid "Show footer at Get Started Button. This options available for only Footer layout 3."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:91
+msgid "Contact Link"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:97
+msgid "Footer Copyright Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:98
+msgid "Copyright© [y] RadiusHotel by <a href=\"https://radiushotel.com/\">radiushotel</a>"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Footer.php:99
+msgid "Add [y] flag anywhere for dynamic year."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:30
+msgid "General"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:31
+msgid "General Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:47
+msgid "Container Width"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:49
+msgid "Enter more than 1024"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:54
+msgid "Enable SVG Upload"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:55
+msgid "Only administrators can upload SVG. Files with scripts are rejected."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:60
+msgid "Back to Top"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:65
+msgid "Remove Admin Bar"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:66
+msgid "This option not work for administrator role."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:71
+msgid "Disable Image Srcset"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:72
+msgid "Disables the srcset attribute for responsive image sizes in WordPress."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:77
+msgid "Preloader"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:82
+msgid "Creative Mouse?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:87
+msgid "Enable Gradient Text Logo"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:88
+msgid "This options works only for Text Logo."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:93
+msgid "Global Gradient Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:95
+msgid "You can apply this gradient anywhere within your theme. For creating custom gradients, we recommend using- https://cssgradient.io/. Ex. linear-gradient(117deg, #ff11d1 0%, #2758ff 50%, #08f7af 100%)"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:100
+msgid "Preloader Logo"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:101
+msgid "Upload preloader logo for your site."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:102, ../inc/Api/Customizer/Sections/SiteIdentity.php:40, ../inc/Api/Customizer/Sections/ZControllerExample.php:159
+msgid "Logo"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:108
+msgid "Preloader Background Color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:114
+msgid "Full Site Image Blend"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:118
+msgid "Blend (Grayscale)"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:124
+msgid "Site Radius"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:125
+msgid "Default 12px. Enter radius with unit. ex. 10px"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:130
+msgid "Button Radius"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/General.php:131
+msgid "Default 6px. Enter radius with unit. ex. 4px"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:30
+msgid "Main Menu Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:31
+msgid "Header Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:49, ../inc/Api/Customizer/Sections/Header.php:52
+msgid "Menu Alignment"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:53, ../inc/Api/Customizer/Sections/ZControllerExample.php:88, ../inc/Api/Customizer/Sections/ZControllerExample.php:106, ../inc/Api/Customizer/Sections/ZControllerExample.php:137
+msgid "Left Alignment"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:54, ../inc/Api/Customizer/Sections/ZControllerExample.php:89, ../inc/Api/Customizer/Sections/ZControllerExample.php:107, ../inc/Api/Customizer/Sections/ZControllerExample.php:138
+msgid "Center Alignment"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:55, ../inc/Api/Customizer/Sections/ZControllerExample.php:90, ../inc/Api/Customizer/Sections/ZControllerExample.php:108, ../inc/Api/Customizer/Sections/ZControllerExample.php:139
+msgid "Right Alignment"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:61
+msgid "Header Width"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:71
+msgid "Header Max Width (PX)"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:72
+msgid "Enter a number greater than 1440. Remove value for 100%"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:78
+msgid "Sticky Header"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:79
+msgid "Show header at the top when scrolling down"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:84
+msgid "Transparent Header"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:90
+msgid "Header Dark Shadow"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:92
+msgid "It works only for the transparent header."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:97
+msgid "Header Border"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:106
+msgid "Menu Icon Wrapper"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:111
+msgid "User Login ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:117
+msgid "Custom Login Link"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:123
+msgid "Search Icon ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:129
+msgid "Hamburger Menu"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:130
+msgid "It will be hide only for desktop."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:136
+msgid "Icon Separator"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:142
+msgid "Offcanvas Social"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:148
+msgid "Header Button ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:154
+msgid "Button Link"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:160
+msgid "Hamburger icon animation"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:163
+msgid "Animation 1"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:164
+msgid "Animation 2"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:165
+msgid "Animation 3"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:166
+msgid "Animation 4"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Header.php:176
+msgid "Menu Icon Order"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:28
+msgid "Modify Static Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:29
+msgid "You can change all static text of the theme."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:45
+msgid "Header Labels"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:50
+msgid "Menu Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:51
+msgid "Menu"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:52
+msgid "Context: Menu Button"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:57, ../inc/Api/Customizer/Sections/Labels.php:58
+msgid "Sign In"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:59
+msgid "Context: SignIn Button"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:64, ../inc/Api/Customizer/Sections/Labels.php:65
+msgid "Get Started"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:66
+msgid "Context: Get Started"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:72, ../inc/Api/Customizer/Sections/Labels.php:73
+msgid "Contact Info"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:74
+msgid "Context: Contact Info"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:79, ../inc/Api/Customizer/Sections/Labels.php:80
+msgid "Follow Us On"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:81
+msgid "Context: Follow Us On"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:86
+msgid "About Us"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:87
+msgid "Context: About Us"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:92
+msgid "About Text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:93
+msgid "Enter about text here."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:98
+msgid "Footer Labels"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:103
+msgid "Are You Ready"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:104
+msgid "ARE YOU READY TO GET STARTED?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:105
+msgid "Context: Footer Are You Ready"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:110, ../inc/Api/Customizer/Sections/Labels.php:111
+msgid "Contact Us"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:112
+msgid "Context: Footer contact button"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:117
+msgid "Blog Labels"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:121
+msgid "By"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:123
+msgid "Context: Meta Author Prefix"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:127, ../inc/Api/Customizer/Sections/Labels.php:128
+msgid "Tags:"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:129
+msgid "Context: Single blog footer tags label"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:133, ../inc/Api/Customizer/Sections/Labels.php:134
+msgid "Socials:"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:135
+msgid "Context: Single blog footer Socials label"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:139
+msgid "Blog Read More:"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:140, ../template-parts/blog/content.php:65
+msgid "Read More"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Labels.php:141
+msgid "Context: Blog read more text"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/LayoutsBlogs.php:32
+msgid "Blog Layout"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/LayoutsError.php:32
+msgid "Error Layout"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/LayoutsPage.php:33
+msgid "Page Layout"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/LayoutsSingle.php:32
+msgid "Single Layout"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/LayoutsWooArchive.php:32
+msgid "Woocommerce Archive"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/LayoutsWooSingle.php:33
+msgid "Woocommerce Single"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/navDrawer.php:30, ../inc/Api/Customizer/Sections/navDrawer.php:31
+msgid "Nav Drawer Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/navDrawer.php:49
+msgid "About Us ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/navDrawer.php:56
+msgid "Phone ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/navDrawer.php:63
+msgid "Email ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/navDrawer.php:70
+msgid "Address ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:38
+msgid "Main Logo"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:39
+msgid "Upload main logo for your site."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:45, ../inc/Api/Customizer/Sections/SiteIdentity.php:47
+msgid "Light Logo"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:46
+msgid "Upload light logo for transparent header. It should a white logo"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:52, ../inc/Api/Customizer/Sections/SiteIdentity.php:54
+msgid "Mobile Logo"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:53
+msgid "Upload, if you need a different logo for mobile device.."
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:59
+msgid "Main Logo Dimension"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:60, ../inc/Api/Customizer/Sections/SiteIdentity.php:68
+msgid "Enter the width and height value separate by comma (,). Eg. 120px,45px"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/SiteIdentity.php:67
+msgid "Mobile Logo Dimension"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Socials.php:31
+msgid "Socials Information"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Socials.php:32
+msgid "Socials Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Topbar.php:30
+msgid "Topbar Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Topbar.php:31
+msgid "Top Bar Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Topbar.php:48
+msgid "Topbar Visibility"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Topbar.php:54
+msgid "Topbar Address ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Topbar.php:60
+msgid "Topbar Phone ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/Topbar.php:66
+msgid "Topbar Email ?"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyBody.php:29, ../inc/Api/Customizer/Sections/TypographyBody.php:48
+msgid "Body Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyBody.php:30
+msgid "Body Typography Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:29
+msgid "Heading Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:30
+msgid "Heading Typography Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:48
+msgid "All Headings Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:61
+msgid "H1 Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:74
+msgid "H2 Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:87
+msgid "H3 Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:100
+msgid "H4 Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:113
+msgid "H5 Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyHeading.php:126
+msgid "H6 Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyMenu.php:29, ../inc/Api/Customizer/Sections/TypographyMenu.php:48
+msgid "Menu Typography"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/TypographyMenu.php:30
+msgid "Menu Typography Section"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:29
+msgid "Test Controls"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:30
+msgid "Customize the Test"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:52
+msgid "All controls"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:53
+msgid "All controls are here"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:58
+msgid "Choose switch"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:63, ../inc/Api/Customizer/Sections/ZControllerExample.php:64
+msgid "Text Default"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:72
+msgid "Choose switch2"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:76
+msgid "url"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:77
+msgid "url Default"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:84
+msgid "Select a Val"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:85, ../inc/Api/Customizer/Sections/ZControllerExample.php:103
+msgid "Select Discription"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:95
+msgid "Textarea"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:96, ../inc/Api/Customizer/Sections/ZControllerExample.php:115
+msgid "Textarea Default"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:102
+msgid "Select a Val2"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:114
+msgid "Textarea2"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:122
+msgid "Choose checkbox"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:127
+msgid "Checkbox Textarea2"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:135
+msgid "Choose radio"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:145
+msgid "radiushotel_test_radio Textarea2 - menu-center"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:158
+msgid "Choose Image"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:177
+msgid "Select a Number"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:178
+msgid "Select Number"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:184
+msgid "Choose page"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:190
+msgid "Choose color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:194
+msgid "Choose alfa_color"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:198
+msgid "Choose datetime"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:218
+msgid "Choose repeater"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:223, ../inc/Api/Customizer/Sections/ZControllerExample.php:230
+msgid "Meta Order"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:274
+msgid "Style 1"
+msgstr ""
+
+#: ../inc/Api/Customizer/Sections/ZControllerExample.php:282
+msgid "Style 3"
+msgstr ""
+
+#: ../inc/Framework/Customize/Controls/GalleryControl.php:37, ../inc/Framework/Customize/Controls/RepeaterControl.php:41
+msgid "Add"
+msgstr ""
+
+#: ../inc/Framework/Customize/Controls/GoogleFontsControls.php:123
+msgid "Font weight"
+msgstr ""
+
+#: ../inc/Framework/Customize/Controls/GoogleFontsControls.php:137
+msgid "Font Size"
+msgstr ""
+
+#: ../inc/Framework/Customize/Controls/GoogleFontsControls.php:139, ../inc/Framework/Customize/Controls/GoogleFontsControls.php:145
+msgid "px"
+msgstr ""
+
+#: ../inc/Framework/Customize/Controls/GoogleFontsControls.php:143
+msgid "Line Height"
+msgstr ""
+
+#: ../inc/Framework/Customize/Controls/HeadingControl.php:36
+msgid "Reset all theme options to their defaults? This cannot be undone."
+msgstr ""
+
+#: ../inc/Framework/Customize/Controls/HeadingControl.php:37
+msgid "Reset Customize"
+msgstr ""
+
+#: ../page-templates/template-fullwidth.php:3
+msgid "Fullwidth Template No title"
+msgstr ""
+
+#: ../page-templates/template-fullwidth.php:39, ../template-parts/content-page.php:38
+msgid "Pages:"
+msgstr ""
+
+#: ../searchform.php:16
+msgid "Search here ..."
+msgstr ""
+
+#: ../template-parts/content-banner.php:44
+msgctxt "breadcrumb"
+msgid "Home"
+msgstr ""
+
+#: ../template-parts/content-none.php:16
+msgid "Nothing Found"
+msgstr ""
+
+#: ../template-parts/content-none.php:52
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: ../template-parts/content-none.php:43
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: ../template-parts/content-none.php:29
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: ../template-parts/blog/card.php:34, ../template-parts/blog/content.php:30
+msgid "Featured"
+msgstr ""
+
+#: ../template-parts/custom/single-pagination.php:26
+msgid "Previous Post: "
+msgstr ""
+
+#: ../template-parts/custom/single-pagination.php:43
+msgid "Next Post: "
+msgstr ""

@@ -1,0 +1,1681 @@
+/*
+ * RadiusHotel Customizer controls
+ *
+ * Elementor-panel style: compact controls with the label on the left and the field on the right,
+ * full-width rows for text, media, typography and lists, section bars for headings.
+ * Colors and sizes are tokens on #customize-controls, change them there.
+ */
+
+#customize-controls {
+	--nz-accent: var(--wp-admin-theme-color, #2271b1);
+	--nz-accent-dark: var(--wp-admin-theme-color-darker-10, #135e96);
+	--nz-accent-soft: rgba(34, 113, 177, .08);
+	--nz-ring: 0 0 0 3px rgba(34, 113, 177, .18);
+	--nz-text: #0c0d0e;
+	--nz-label: #515962;
+	--nz-muted: #8a929b;
+	--nz-border: #d5d8dc;
+	--nz-border-hover: #a4afb7;
+	--nz-divider: #e6e8ea;
+	--nz-bg: #ffffff;
+	--nz-bg-soft: #f6f7f8;
+	--nz-danger: #d63638;
+	--nz-radius: 4px;
+	--nz-field-h: 32px;
+	--nz-ease: .15s ease;
+}
+
+/* --------------------------------------------------------------------------
+   WordPress chrome adjustments
+   -------------------------------------------------------------------------- */
+#customize-controls ul {
+	list-style: none;
+}
+
+#customize-preview iframe {
+	background-color: #fff;
+}
+
+#customize-theme-controls .customize-pane-child.accordion-section-content {
+	background: var(--nz-bg);
+	height: 100%;
+}
+
+#customize-controls .panel-meta.customize-info .accordion-section-title,
+.customize-panel-back,
+.customize-section-back {
+	background: var(--nz-bg) !important;
+	border: none !important;
+}
+
+.customize-section-back {
+	border-right: 1px solid var(--nz-divider) !important;
+}
+
+.customize-section-description-container {
+	margin-bottom: 16px;
+}
+
+/* Sections replaced by theme options */
+#customize-control-custom_logo,
+#accordion-section-header_image,
+#accordion-section-background_image,
+#accordion-section-colors {
+	display: none !important;
+}
+
+/* --------------------------------------------------------------------------
+   Base control
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control {
+	margin-bottom: 18px;
+	font-size: 12px;
+	color: var(--nz-text);
+}
+
+#customize-controls .customize-control-title {
+	display: block;
+	margin: 0 0 7px;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.4;
+	color: var(--nz-label);
+}
+
+#customize-controls .customize-control-description,
+#customize-controls .customize-control .description {
+	display: block;
+	margin: 6px 0 0;
+	font-size: 11px;
+	font-style: italic;
+	line-height: 1.5;
+	color: var(--nz-muted);
+}
+
+/* Description directly under the title sits above the field */
+#customize-controls .customize-control-title + .customize-control-description,
+#customize-controls label:has(> .customize-control-title) + .customize-control-description {
+	margin: -3px 0 8px;
+}
+
+/* --------------------------------------------------------------------------
+   Fields: text, url, number, textarea, select
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control input[type="text"],
+#customize-controls .customize-control input[type="url"],
+#customize-controls .customize-control input[type="email"],
+#customize-controls .customize-control input[type="number"],
+#customize-controls .customize-control input[type="search"],
+#customize-controls .customize-control input[type="password"],
+#customize-controls .customize-control input[type="tel"],
+#customize-controls .customize-control input[type="date"],
+#customize-controls .customize-control textarea,
+#customize-controls .customize-control select {
+	width: 100%;
+	max-width: 100%;
+	min-height: var(--nz-field-h);
+	margin: 0;
+	padding: 4px 10px;
+	font-size: 12px;
+	line-height: 1.4;
+	color: var(--nz-text);
+	background-color: var(--nz-bg);
+	border: 1px solid var(--nz-border);
+	border-radius: var(--nz-radius);
+	box-shadow: none;
+	transition: border-color var(--nz-ease), box-shadow var(--nz-ease);
+}
+
+#customize-controls .customize-control textarea {
+	min-height: 90px;
+	padding: 8px 10px;
+	resize: vertical;
+}
+
+#customize-controls .customize-control select {
+	padding-right: 28px;
+	cursor: pointer;
+	-webkit-appearance: none;
+	appearance: none;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='none' stroke='%23515962' stroke-width='1.5' d='M1 1l4 4 4-4'/%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: right 10px center;
+	background-size: 10px 6px;
+}
+
+#customize-controls .customize-control input:hover,
+#customize-controls .customize-control textarea:hover,
+#customize-controls .customize-control select:hover {
+	border-color: var(--nz-border-hover);
+}
+
+#customize-controls .customize-control input:focus,
+#customize-controls .customize-control textarea:focus,
+#customize-controls .customize-control select:focus {
+	border-color: var(--nz-accent);
+	box-shadow: var(--nz-ring);
+	outline: none;
+}
+
+#customize-controls .customize-control input::placeholder,
+#customize-controls .customize-control textarea::placeholder {
+	color: var(--nz-muted);
+}
+
+#customize-controls .customize-control input[type="number"] {
+	-moz-appearance: textfield;
+}
+
+#customize-controls .customize-control input[type="number"]::-webkit-outer-spin-button,
+#customize-controls .customize-control input[type="number"]::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+/* Inline controls: label left, field right (Elementor style) */
+#customize-controls .customize-control-select,
+#customize-controls .customize-control-number,
+#customize-controls .customize-control-dropdown_posts {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 52%);
+	column-gap: 12px;
+	align-items: center;
+}
+
+#customize-controls .customize-control-number {
+	grid-template-columns: minmax(0, 1fr) 90px;
+}
+
+#customize-controls .customize-control-select > *,
+#customize-controls .customize-control-number > *,
+#customize-controls .customize-control-dropdown_posts > * {
+	grid-column: 1 / -1;
+}
+
+#customize-controls .customize-control-select > .customize-control-title,
+#customize-controls .customize-control-number > .customize-control-title,
+#customize-controls .customize-control-select > label,
+#customize-controls .customize-control-number > label {
+	grid-column: 1;
+	grid-row: 1;
+	margin: 0;
+}
+
+#customize-controls .customize-control-select > select,
+#customize-controls .customize-control-number > input {
+	grid-column: 2;
+	grid-row: 1;
+}
+
+#customize-controls .customize-control-select > .customize-control-description,
+#customize-controls .customize-control-number > .customize-control-description,
+#customize-controls .customize-control-select > .description,
+#customize-controls .customize-control-number > .description {
+	grid-row: 2;
+	margin: 6px 0 0;
+}
+
+/* dropdown_posts uses its own wrapper */
+#customize-controls .dropdown_posts_control {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 52%);
+	column-gap: 12px;
+	align-items: center;
+	grid-column: 1 / -1;
+}
+
+#customize-controls .dropdown_posts_control .customize-control-title {
+	margin: 0;
+}
+
+#customize-controls .dropdown_posts_control .customize-control-description {
+	grid-column: 1 / -1;
+	grid-row: 2;
+}
+
+/* --------------------------------------------------------------------------
+   Checkbox and radio (core)
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control input[type="checkbox"],
+#customize-controls .customize-control input[type="radio"] {
+	width: 16px;
+	height: 16px;
+	min-width: 16px;
+	min-height: 0;
+	margin: 0 8px 0 0;
+	border: 1px solid var(--nz-border);
+	box-shadow: none;
+	vertical-align: middle;
+	transition: border-color var(--nz-ease), background-color var(--nz-ease);
+}
+
+#customize-controls .customize-control input[type="checkbox"] {
+	border-radius: 3px;
+}
+
+#customize-controls .customize-control input[type="checkbox"]:checked {
+	background: var(--nz-accent);
+	border-color: var(--nz-accent);
+}
+
+#customize-controls .customize-control input[type="checkbox"]:checked::before {
+	content: "";
+	display: block;
+	width: 4px;
+	height: 8px;
+	margin: 1px auto 0;
+	border: solid #fff;
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+}
+
+#customize-controls .customize-control input[type="radio"]:checked {
+	border-color: var(--nz-accent);
+}
+
+#customize-controls .customize-control input[type="radio"]:checked::before {
+	width: 8px;
+	height: 8px;
+	margin: 3px;
+	background: var(--nz-accent);
+}
+
+#customize-controls .customize-control-checkbox label,
+#customize-controls .customize-control-radio label {
+	display: flex;
+	align-items: center;
+	font-size: 12px;
+	color: var(--nz-text);
+	cursor: pointer;
+}
+
+#customize-controls .customize-control-checkbox .customize-inside-control-row,
+#customize-controls .customize-control-radio .customize-inside-control-row {
+	display: flex;
+	align-items: center;
+	margin: 0 0 8px;
+	padding: 0;
+}
+
+#customize-controls .customize-control-checkbox .customize-inside-control-row {
+	margin: 0;
+}
+
+#customize-controls .customize-control-checkbox .customize-inside-control-row input,
+#customize-controls .customize-control-radio .customize-inside-control-row input {
+	margin: 0 8px 0 0;
+}
+
+#customize-controls .customize-control-checkbox .customize-inside-control-row label,
+#customize-controls .customize-control-radio .customize-inside-control-row label {
+	margin: 0;
+	padding: 0;
+}
+
+#customize-controls .customize-control-checkbox .customize-inside-control-row .description {
+	margin-left: 24px;
+}
+
+/* --------------------------------------------------------------------------
+   Heading: section bar
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control:has(> .radiushotel-framework-custom-headding) {
+	margin-top: 26px;
+	margin-bottom: 18px;
+}
+
+#customize-controls .customize-pane-child > .customize-control:first-of-type:has(> .radiushotel-framework-custom-headding),
+#customize-controls .customize-section-description-container + .customize-control:has(> .radiushotel-framework-custom-headding) {
+	margin-top: 4px;
+}
+
+.radiushotel-framework-custom-headding {
+	margin: 0 -12px;
+}
+
+.radiushotel-framework-custom-headding br {
+	display: none;
+}
+
+#customize-controls .customize-control-heading {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 11px 12px;
+	font-size: 11px;
+	font-weight: 700;
+	line-height: 1.3;
+	letter-spacing: .07em;
+	text-transform: uppercase;
+	text-align: left;
+	color: var(--nz-text);
+	background: var(--nz-bg-soft);
+	border-top: 1px solid var(--nz-divider);
+	border-bottom: 1px solid var(--nz-divider);
+	border-radius: 0;
+}
+
+#customize-controls .customize-control-heading::before {
+	content: "";
+	width: 3px;
+	height: 12px;
+	border-radius: 2px;
+	background: var(--nz-accent);
+}
+
+/* Reset button that can sit in a heading */
+.radiushotel-framework-custom-headding .button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	width: calc(100% - 24px);
+	margin: 0 12px;
+	min-height: var(--nz-field-h);
+	font-size: 12px;
+	color: var(--nz-danger);
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-border);
+	border-radius: var(--nz-radius);
+	box-shadow: none;
+}
+
+.radiushotel-framework-custom-headding .button::before {
+	content: "\f531";
+	font: normal 14px/1 dashicons;
+}
+
+.radiushotel-framework-custom-headding .button:hover,
+.radiushotel-framework-custom-headding .button:focus {
+	color: #fff;
+	background: var(--nz-danger);
+	border-color: var(--nz-danger);
+	box-shadow: none;
+}
+
+.radiushotel-framework-custom-headding .customize-control-heading + .button {
+	margin-top: 12px;
+}
+
+/* --------------------------------------------------------------------------
+   Separator
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control-separator {
+	margin: 4px 0 18px;
+}
+
+/* A section bar already separates, skip the line right before it */
+#customize-controls .customize-control-separator:has(+ .customize-control > .radiushotel-framework-custom-headding) {
+	display: none;
+}
+
+.radiushotel-customize-separator {
+	height: 0;
+	margin: 0;
+	border: 0;
+	border-top: 1px solid var(--nz-divider);
+}
+
+/* --------------------------------------------------------------------------
+   Notice
+   -------------------------------------------------------------------------- */
+.simple-notice-custom-control {
+	padding: 10px 12px;
+	background: var(--nz-accent-soft);
+	border-left: 3px solid var(--nz-accent);
+	border-radius: 0 var(--nz-radius) var(--nz-radius) 0;
+}
+
+#customize-controls .simple-notice-custom-control .customize-control-title {
+	margin-bottom: 4px;
+	font-weight: 600;
+	color: var(--nz-text);
+}
+
+#customize-controls .simple-notice-custom-control .customize-control-description {
+	margin: 0;
+	font-style: normal;
+	color: var(--nz-label);
+}
+
+.simple-notice-custom-control code {
+	padding: 1px 4px;
+	font-size: 11px;
+	background: rgba(0, 0, 0, .06);
+	border-radius: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Switch (YES / NO)
+   -------------------------------------------------------------------------- */
+.toggle-switch-control {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.toggle-switch-text {
+	flex: 1;
+	min-width: 0;
+	padding-top: 2px;
+}
+
+#customize-controls .toggle-switch-control .customize-control-title {
+	margin: 0;
+	cursor: pointer;
+}
+
+#customize-controls .toggle-switch-control .customize-control-description {
+	margin-top: 3px;
+}
+
+/* Child options of a switch */
+.toggle-switch-control.extra-padding {
+	margin-left: 2px;
+	padding-left: 12px;
+	border-left: 2px solid var(--nz-divider);
+}
+
+.toggle-switch {
+	position: relative;
+	flex: 0 0 auto;
+}
+
+#customize-controls .toggle-switch .toggle-switch-checkbox {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	min-height: 0;
+	margin: 0;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.toggle-switch .toggle-switch-label {
+	position: relative;
+	display: block;
+	width: 48px;
+	height: 22px;
+	margin: 0;
+	background: var(--nz-border);
+	border-radius: 11px;
+	cursor: pointer;
+	transition: background-color var(--nz-ease);
+}
+
+.toggle-switch .toggle-switch-label:hover {
+	background: var(--nz-border-hover);
+}
+
+.toggle-switch-inner::before,
+.toggle-switch-inner::after {
+	position: absolute;
+	top: 0;
+	font-size: 9px;
+	font-weight: 700;
+	line-height: 22px;
+	letter-spacing: .02em;
+	color: #fff;
+	transition: opacity var(--nz-ease);
+}
+
+.toggle-switch-inner::before {
+	content: "YES";
+	left: 6px;
+	opacity: 0;
+}
+
+.toggle-switch-inner::after {
+	content: "NO";
+	right: 8px;
+}
+
+.toggle-switch-switch {
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	background: #fff;
+	border-radius: 50%;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .2);
+	transition: transform var(--nz-ease);
+}
+
+.toggle-switch-checkbox:checked + .toggle-switch-label {
+	background: var(--nz-accent);
+}
+
+.toggle-switch-checkbox:checked + .toggle-switch-label .toggle-switch-inner::before {
+	opacity: 1;
+}
+
+.toggle-switch-checkbox:checked + .toggle-switch-label .toggle-switch-inner::after {
+	opacity: 0;
+}
+
+.toggle-switch-checkbox:checked + .toggle-switch-label .toggle-switch-switch {
+	transform: translateX(26px);
+}
+
+.toggle-switch-checkbox:focus-visible + .toggle-switch-label {
+	box-shadow: var(--nz-ring);
+}
+
+/* --------------------------------------------------------------------------
+   Choose (text radio buttons)
+   -------------------------------------------------------------------------- */
+.text_radio_button_control .radio-buttons {
+	display: flex;
+}
+
+.text_radio_button_control .radio-button-label {
+	flex: 1;
+	margin: 0;
+}
+
+#customize-controls .text_radio_button_control .radio-button-label > input {
+	position: absolute;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.text_radio_button_control .radio-button-label span {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: var(--nz-field-h);
+	margin-left: -1px;
+	padding: 0 6px;
+	font-size: 12px;
+	color: var(--nz-label);
+	text-align: center;
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-border);
+	cursor: pointer;
+	transition: all var(--nz-ease);
+}
+
+.text_radio_button_control .radio-button-label:first-child span {
+	margin-left: 0;
+	border-radius: var(--nz-radius) 0 0 var(--nz-radius);
+}
+
+.text_radio_button_control .radio-button-label:last-child span {
+	border-radius: 0 var(--nz-radius) var(--nz-radius) 0;
+}
+
+.text_radio_button_control .radio-button-label span:hover {
+	color: var(--nz-text);
+	background: var(--nz-bg-soft);
+}
+
+.text_radio_button_control .radio-button-label > input:checked + span {
+	position: relative;
+	color: #fff;
+	background: var(--nz-accent);
+	border-color: var(--nz-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Image choice (image_select) and image checkbox
+   -------------------------------------------------------------------------- */
+.image_radio_button_control .radio-buttons {
+	display: grid;
+	grid-template-columns: repeat(var(--columns, 1), minmax(0, 1fr));
+	gap: 10px;
+}
+
+.image_radio_button_control .radio-button-label {
+	display: block;
+	margin: 0;
+	cursor: pointer;
+}
+
+#customize-controls .image_radio_button_control .radio-button-label > input,
+#customize-controls .image_checkbox_control .checkbox-label > input {
+	position: absolute;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.image_radio_button_control .radio-button-card {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 40px;
+	padding: 6px;
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-border);
+	border-radius: 6px;
+	transition: border-color var(--nz-ease), box-shadow var(--nz-ease);
+}
+
+.image_radio_button_control .radio-button-card img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 3px;
+}
+
+.image_radio_button_control .radio-button-label:hover .radio-button-card {
+	border-color: var(--nz-border-hover);
+}
+
+.image_radio_button_control .radio-button-check {
+	position: absolute;
+	top: -7px;
+	right: -7px;
+	width: 18px;
+	height: 18px;
+	background: var(--nz-accent);
+	border: 2px solid #fff;
+	border-radius: 50%;
+	opacity: 0;
+	transform: scale(.6);
+	transition: opacity var(--nz-ease), transform var(--nz-ease);
+}
+
+.image_radio_button_control .radio-button-check::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 5px;
+	width: 3px;
+	height: 6px;
+	border: solid #fff;
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+}
+
+.image_radio_button_control .radio-button-name {
+	display: block;
+	margin-top: 5px;
+	font-size: 11px;
+	line-height: 1.3;
+	color: var(--nz-muted);
+	text-align: center;
+}
+
+.image_radio_button_control input:checked + .radio-button-card {
+	border-color: var(--nz-accent);
+	box-shadow: 0 0 0 1px var(--nz-accent);
+}
+
+.image_radio_button_control input:checked + .radio-button-card .radio-button-check {
+	opacity: 1;
+	transform: scale(1);
+}
+
+.image_radio_button_control input:checked ~ .radio-button-name {
+	color: var(--nz-accent);
+	font-weight: 500;
+}
+
+.image_radio_button_control input:focus-visible + .radio-button-card {
+	box-shadow: var(--nz-ring);
+}
+
+.image_checkbox_control .checkbox-label {
+	display: inline-block;
+	margin: 0 6px 6px 0;
+	cursor: pointer;
+}
+
+.image_checkbox_control .checkbox-label > img {
+	display: block;
+	padding: 4px;
+	border: 1px solid var(--nz-border);
+	border-radius: 6px;
+	transition: border-color var(--nz-ease);
+}
+
+.image_checkbox_control .checkbox-label > input:checked + img {
+	border-color: var(--nz-accent);
+	box-shadow: 0 0 0 1px var(--nz-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Slider
+   -------------------------------------------------------------------------- */
+.slider-custom-control {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 64px;
+	grid-template-areas:
+		"title reset"
+		"slider value";
+	align-items: center;
+	column-gap: 12px;
+	row-gap: 8px;
+}
+
+#customize-controls .slider-custom-control .customize-control-title {
+	grid-area: title;
+	margin: 0;
+}
+
+#customize-controls .slider-custom-control .customize-control-slider-value {
+	grid-area: value;
+	min-height: 28px;
+	padding: 2px 6px;
+	text-align: center;
+}
+
+.slider-custom-control .slider-reset {
+	grid-area: reset;
+	justify-self: end;
+	width: 16px;
+	height: 16px;
+	font-size: 14px;
+	color: var(--nz-muted);
+	cursor: pointer;
+	transition: color var(--nz-ease), transform .3s ease;
+}
+
+.slider-custom-control .slider-reset:hover {
+	color: var(--nz-accent);
+	transform: rotate(-90deg);
+}
+
+.slider-custom-control .slider {
+	grid-area: slider;
+	position: relative;
+	height: 4px;
+	margin: 0 7px;
+	background: var(--nz-divider);
+	border: 0;
+	border-radius: 2px;
+}
+
+.slider-custom-control .ui-slider-handle {
+	position: absolute;
+	top: 50%;
+	width: 14px;
+	height: 14px;
+	margin: -7px 0 0 -7px;
+	background: #fff;
+	border: 2px solid var(--nz-accent);
+	border-radius: 50%;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, .15);
+	outline: none;
+	cursor: ew-resize;
+	transition: box-shadow var(--nz-ease);
+}
+
+.slider-custom-control .ui-slider-handle:hover,
+.slider-custom-control .ui-slider-handle:focus,
+.slider-custom-control .ui-slider-handle.ui-state-active {
+	box-shadow: var(--nz-ring);
+}
+
+/* --------------------------------------------------------------------------
+   Color & alpha color
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control-color,
+#customize-controls .customize-control-alpha-color {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	column-gap: 12px;
+	align-items: center;
+}
+
+#customize-controls .customize-control-color > *,
+#customize-controls .customize-control-alpha-color > * {
+	grid-column: 1;
+}
+
+#customize-controls .customize-control-color .customize-control-title,
+#customize-controls .customize-control-alpha-color .customize-control-title {
+	margin: 0;
+}
+
+#customize-controls .customize-control-color .customize-control-content,
+#customize-controls .customize-control-alpha-color > .wp-picker-container {
+	grid-column: 2;
+	grid-row: 1;
+	justify-self: end;
+}
+
+#customize-controls .customize-control-color > .description,
+#customize-controls .customize-control-color > .customize-control-description,
+#customize-controls .customize-control-alpha-color > label .customize-control-description {
+	grid-column: 1 / -1;
+}
+
+/* Open picker takes the whole row */
+#customize-controls .customize-control-color .customize-control-content:has(.wp-picker-active),
+#customize-controls .customize-control-alpha-color > .wp-picker-container.wp-picker-active {
+	grid-column: 1 / -1;
+	grid-row: 2;
+	justify-self: stretch;
+	margin-top: 10px;
+}
+
+/* Swatch */
+#customize-controls .customize-control .wp-picker-container .wp-color-result.button {
+	position: relative;
+	float: none;
+	width: 32px;
+	height: 28px;
+	min-height: 28px;
+	margin: 0;
+	padding: 0;
+	border: 1px solid var(--nz-border);
+	border-radius: var(--nz-radius);
+	box-shadow: inset 0 0 0 2px #fff;
+	transition: border-color var(--nz-ease), box-shadow var(--nz-ease);
+}
+
+#customize-controls .customize-control .wp-color-result .wp-color-result-text {
+	display: none;
+}
+
+/* No color set: checkerboard, like an empty swatch in Elementor */
+#customize-controls .customize-control .wp-picker-container .wp-color-result.button:not([style]),
+#customize-controls .customize-control .wp-picker-container .wp-color-result.button[style=""] {
+	background-color: #fff;
+	background-image: linear-gradient(45deg, #e2e4e7 25%, transparent 25%), linear-gradient(-45deg, #e2e4e7 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #e2e4e7 75%), linear-gradient(-45deg, transparent 75%, #e2e4e7 75%);
+	background-size: 8px 8px;
+	background-position: 0 0, 0 4px, 4px -4px, -4px 0;
+}
+
+#customize-controls .customize-control .wp-picker-container .wp-color-result.button:hover {
+	border-color: var(--nz-border-hover);
+}
+
+#customize-controls .customize-control .wp-picker-container .wp-color-result.button:focus,
+#customize-controls .customize-control .wp-picker-active .wp-color-result.button {
+	border-color: var(--nz-accent);
+	box-shadow: inset 0 0 0 2px #fff, var(--nz-ring);
+}
+
+/* Hex input + Default / Clear */
+#customize-controls .customize-control .wp-picker-active .wp-picker-input-wrap {
+	display: inline-flex;
+	gap: 6px;
+	width: calc(100% - 42px);
+	margin-left: 8px;
+	vertical-align: top;
+}
+
+#customize-controls .customize-control .wp-picker-input-wrap label {
+	flex: 1;
+	margin: 0;
+}
+
+#customize-controls .customize-control .wp-picker-input-wrap input[type="text"] {
+	width: 100%;
+	min-height: 28px;
+	padding: 2px 8px;
+	font-family: Menlo, Consolas, monospace;
+	font-size: 11px;
+}
+
+#customize-controls .customize-control .wp-picker-input-wrap .button {
+	position: static;
+	min-height: 28px;
+	height: 28px;
+	margin: 0;
+	padding: 0 10px !important;
+	font-size: 11px;
+	line-height: 26px;
+	color: var(--nz-label);
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-border);
+	border-radius: var(--nz-radius);
+	box-shadow: none;
+}
+
+#customize-controls .customize-control .wp-picker-input-wrap .button:hover {
+	color: var(--nz-text);
+	border-color: var(--nz-border-hover);
+}
+
+/* Picker panel */
+#customize-controls .customize-control .wp-picker-container .wp-picker-holder {
+	margin-top: 8px;
+}
+
+#customize-controls .customize-control .wp-picker-container .iris-picker {
+	width: 100% !important;
+	padding-bottom: 8px;
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-divider);
+	border-radius: 6px;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, .06);
+}
+
+#customize-controls .customize-control-alpha-color .wp-picker-container .iris-picker {
+	border-radius: 6px 6px 0 0;
+	border-bottom: 0;
+	box-shadow: none;
+}
+
+#customize-controls .customize-control .wp-picker-container .iris-picker .iris-square {
+	width: calc(100% - 52px) !important;
+	margin-right: 0;
+	border-radius: 4px;
+}
+
+#customize-controls .customize-control .wp-picker-container .iris-picker .iris-strip {
+	float: right;
+	border-radius: 4px;
+}
+
+.iris-border .iris-palette-container {
+	display: flex;
+	gap: 4px;
+}
+
+.iris-border .iris-palette-container a {
+	flex: 1;
+	margin: 0 !important;
+	border-radius: 3px;
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .08);
+}
+
+.customize-control .wp-picker-container .iris-border .iris-palette-container {
+	width: calc(100% - 74px);
+}
+
+/* Alpha slider (added by customizer.js) */
+.wp-picker-container .wp-picker-open ~ .wp-picker-holder .alpha-color-picker-container {
+	display: block;
+}
+
+.alpha-color-picker-container {
+	position: relative;
+	display: none;
+	padding: 4px 11px 12px;
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-divider);
+	border-top: 0;
+	border-radius: 0 0 6px 6px;
+}
+
+.alpha-color-picker-container .ui-widget-content,
+.alpha-color-picker-container .ui-widget-header,
+.alpha-color-picker-wrap .ui-state-focus {
+	background: transparent;
+	border: none;
+}
+
+.alpha-color-picker-container .ui-slider {
+	position: relative;
+	z-index: 1;
+	width: calc(100% - 28px);
+	height: 20px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+.alpha-color-picker-container .ui-slider-handle,
+.alpha-color-picker-container .ui-widget-content .ui-state-default {
+	position: absolute;
+	z-index: 2;
+	top: 0;
+	width: 30px;
+	height: 22px;
+	margin: -1px 0 0 -15px;
+	padding: 0;
+	font-size: 0;
+	line-height: 20px;
+	color: var(--nz-text);
+	text-decoration: none;
+	background: #fff;
+	border: 1px solid var(--nz-border);
+	border-radius: var(--nz-radius);
+	box-shadow: 0 1px 3px rgba(0, 0, 0, .15);
+	cursor: ew-resize;
+	outline: none;
+}
+
+.alpha-color-picker-container .ui-slider-handle.show-opacity {
+	font-size: 10px;
+	font-weight: 600;
+}
+
+.alpha-color-picker-container .click-zone {
+	position: absolute;
+	left: 10px;
+	display: block;
+	width: 14px;
+	height: 20px;
+}
+
+.alpha-color-picker-container .max-click-zone {
+	right: 10px;
+	left: auto;
+}
+
+.alpha-color-picker-container .transparency {
+	width: 100%;
+	height: 20px;
+	margin-top: -20px;
+	padding: 0;
+	background-color: #fff;
+	background-image: linear-gradient(45deg, #ddd 25%, transparent 25%), linear-gradient(-45deg, #ddd 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #ddd 75%), linear-gradient(-45deg, transparent 75%, #ddd 75%);
+	background-size: 10px 10px;
+	background-position: 0 0, 0 5px, 5px -5px, -5px 0;
+	border-radius: var(--nz-radius);
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .1);
+}
+
+.alpha-color-picker-wrap a.iris-square-value:focus {
+	box-shadow: none;
+}
+
+/* --------------------------------------------------------------------------
+   Media (image upload)
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control-media .attachment-media-view,
+#customize-controls .customize-control-image .attachment-media-view {
+	padding: 0;
+	border: 0;
+	background: transparent;
+}
+
+#customize-controls .attachment-media-view .placeholder {
+	display: none;
+}
+
+#customize-controls .attachment-media-view .upload-button {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	width: 100%;
+	min-height: 96px;
+	margin: 0;
+	padding: 12px !important;
+	font-size: 12px;
+	font-weight: 500;
+	color: var(--nz-label);
+	background-color: var(--nz-bg-soft);
+	background-image: linear-gradient(45deg, #eef0f2 25%, transparent 25%), linear-gradient(-45deg, #eef0f2 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #eef0f2 75%), linear-gradient(-45deg, transparent 75%, #eef0f2 75%);
+	background-size: 16px 16px;
+	background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+	border: 1px dashed var(--nz-border);
+	border-radius: 6px;
+	box-shadow: none;
+	transition: border-color var(--nz-ease), color var(--nz-ease);
+}
+
+#customize-controls .attachment-media-view .upload-button::before {
+	content: "\f128";
+	font: normal 24px/1 dashicons;
+	color: var(--nz-muted);
+}
+
+#customize-controls .attachment-media-view .upload-button:hover,
+#customize-controls .attachment-media-view .upload-button:focus {
+	color: var(--nz-accent);
+	border-color: var(--nz-accent);
+	box-shadow: none;
+}
+
+#customize-controls .attachment-media-view .upload-button:hover::before {
+	color: var(--nz-accent);
+}
+
+#customize-controls .attachment-media-view .thumbnail {
+	padding: 6px;
+	background-color: var(--nz-bg-soft);
+	border: 1px solid var(--nz-border);
+	border-radius: 6px;
+}
+
+#customize-controls .attachment-media-view .thumbnail img {
+	display: block;
+	margin: 0 auto;
+	border-radius: 3px;
+}
+
+#customize-controls .attachment-media-view .actions {
+	display: flex;
+	gap: 6px;
+	margin-top: 8px;
+}
+
+#customize-controls .attachment-media-view .actions .button {
+	flex: 1;
+	float: none;
+	min-height: 28px;
+	height: auto;
+	margin: 0 !important;
+	padding: 4px 10px !important;
+	font-size: 12px;
+	line-height: 1.4;
+	border-radius: var(--nz-radius);
+}
+
+#customize-controls .attachment-media-view .actions .remove-button {
+	color: var(--nz-danger);
+	border-color: var(--nz-border);
+	background: var(--nz-bg);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons inside controls
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control .button:not(.wp-color-result):not(.upload-button):not(.wp-picker-default):not(.wp-picker-clear) {
+	min-height: var(--nz-field-h);
+	padding: 0 14px;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: calc(var(--nz-field-h) - 2px);
+	color: var(--nz-accent);
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-border);
+	border-radius: var(--nz-radius);
+	box-shadow: none;
+	transition: all var(--nz-ease);
+}
+
+#customize-controls .customize-control .button:not(.wp-color-result):not(.upload-button):not(.wp-picker-default):not(.wp-picker-clear):hover {
+	border-color: var(--nz-accent);
+	background: var(--nz-accent-soft);
+}
+
+/* --------------------------------------------------------------------------
+   Select2 (select2 control, typography font list)
+   -------------------------------------------------------------------------- */
+#customize-controls .select2-container {
+	width: 100% !important;
+	font-size: 12px;
+}
+
+#customize-controls .select2-container--default .select2-selection--single,
+#customize-controls .select2-container--default .select2-selection--multiple {
+	min-height: var(--nz-field-h);
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-border);
+	border-radius: var(--nz-radius);
+	transition: border-color var(--nz-ease), box-shadow var(--nz-ease);
+}
+
+#customize-controls .select2-container--default .select2-selection--single:hover,
+#customize-controls .select2-container--default .select2-selection--multiple:hover {
+	border-color: var(--nz-border-hover);
+}
+
+#customize-controls .select2-container--default.select2-container--focus .select2-selection--multiple,
+#customize-controls .select2-container--default.select2-container--open .select2-selection--single,
+#customize-controls .select2-container--default.select2-container--open .select2-selection--multiple {
+	border-color: var(--nz-accent);
+	box-shadow: var(--nz-ring);
+}
+
+#customize-controls .select2-container--default .select2-selection--single .select2-selection__rendered {
+	padding: 0 28px 0 10px;
+	line-height: calc(var(--nz-field-h) - 2px);
+	color: var(--nz-text);
+}
+
+#customize-controls .select2-container--default .select2-selection--single .select2-selection__placeholder {
+	color: var(--nz-muted);
+}
+
+#customize-controls .select2-container--default .select2-selection--single .select2-selection__arrow {
+	top: 0;
+	right: 6px;
+	height: calc(var(--nz-field-h) - 2px);
+}
+
+#customize-controls .select2-container--default .select2-selection--single .select2-selection__arrow b {
+	width: 10px;
+	height: 6px;
+	margin: -3px 0 0 -5px;
+	border: 0;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='none' stroke='%23515962' stroke-width='1.5' d='M1 1l4 4 4-4'/%3E%3C/svg%3E") no-repeat center / 10px 6px;
+}
+
+/* Multiple: sortable chips */
+#customize-controls .select2-container--default .select2-selection--multiple {
+	padding: 4px;
+}
+
+#customize-controls .select2-container--default .select2-selection--multiple .select2-selection__rendered {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: 0;
+	padding: 0;
+}
+
+#customize-controls .select2-container--default .select2-selection--multiple .select2-selection__rendered li {
+	float: none;
+	margin: 0;
+}
+
+#customize-controls .select2-container--default .select2-selection--multiple .select2-selection__choice {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 8px;
+	font-size: 11px;
+	color: var(--nz-text);
+	background: var(--nz-bg-soft);
+	border: 1px solid var(--nz-divider);
+	border-radius: 3px;
+	cursor: move;
+}
+
+#customize-controls .select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+	order: 2;
+	margin: 0;
+	color: var(--nz-muted);
+	font-weight: 400;
+}
+
+#customize-controls .select2-container--default .select2-selection--multiple .select2-selection__choice__remove:hover {
+	color: var(--nz-danger);
+}
+
+#customize-controls .select2-container--default .select2-selection--multiple .select2-selection__clear {
+	margin: 4px 6px 0 0;
+	color: var(--nz-muted);
+}
+
+#customize-controls .select2-container--default .select2-search--inline {
+	flex: 1 1 100%;
+}
+
+#customize-controls .select2-container--default .select2-search--inline .select2-search__field {
+	width: 100% !important;
+	min-height: 24px;
+	margin: 0;
+	padding: 0 6px;
+	border: 0;
+	box-shadow: none;
+}
+
+/* Dropdown (rendered at body level) */
+.wp-customizer .select2-container--open .select2-dropdown {
+	z-index: 500001;
+	overflow: hidden;
+	font-size: 12px;
+	border: 1px solid var(--wp-admin-theme-color, #2271b1);
+	border-radius: 4px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+.wp-customizer .select2-container--open .select2-dropdown--below {
+	margin-top: 4px;
+}
+
+.wp-customizer .select2-container--open .select2-dropdown--above {
+	margin-top: -4px;
+}
+
+.wp-customizer .select2-container--default .select2-search--dropdown {
+	padding: 6px;
+}
+
+.wp-customizer .select2-container--default .select2-search--dropdown .select2-search__field {
+	min-height: 28px;
+	padding: 2px 8px;
+	font-size: 12px;
+	border: 1px solid #d5d8dc;
+	border-radius: 4px;
+	outline: none;
+}
+
+.wp-customizer .select2-container--default .select2-search--dropdown .select2-search__field:focus {
+	border-color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.wp-customizer .select2-container--default .select2-results__option {
+	padding: 6px 10px;
+}
+
+.wp-customizer .select2-container--default .select2-results__option--highlighted[aria-selected] {
+	background: var(--wp-admin-theme-color, #2271b1);
+}
+
+.wp-customizer .select2-container--default .select2-results__option[aria-selected=true] {
+	font-weight: 600;
+	background: #f0f6fc;
+}
+
+/* Hovering an already-selected option: keep the blue row, white text. */
+.wp-customizer .select2-container--default .select2-results__option--highlighted[aria-selected=true] {
+	color: #fff;
+	background: var(--wp-admin-theme-color, #2271b1);
+}
+
+.wp-customizer .select2-container--default .select2-results__group {
+	padding: 8px 10px 4px;
+	font-size: 10px;
+	text-transform: uppercase;
+	letter-spacing: .06em;
+	color: #8a929b;
+}
+
+/* --------------------------------------------------------------------------
+   Typography
+   -------------------------------------------------------------------------- */
+.google_fonts_select_control {
+	padding: 12px;
+	background: var(--nz-bg-soft);
+	border: 1px solid var(--nz-divider);
+	border-radius: 6px;
+}
+
+#customize-controls .google_fonts_select_control > .customize-control-title {
+	margin-bottom: 10px;
+	font-weight: 600;
+	color: var(--nz-text);
+}
+
+.google_fonts_select_control .google-fonts {
+	margin-bottom: 10px;
+}
+
+.google_fonts_select_control .weight-style {
+	display: grid;
+	grid-template-columns: 1.3fr 1fr 1fr;
+	gap: 8px;
+}
+
+.google_fonts_select_control .google-font-style-wrap {
+	position: relative;
+	min-width: 0;
+}
+
+#customize-controls .google_fonts_select_control .google-font-style-wrap .customize-control-description {
+	margin: 0 0 4px;
+	font-size: 10px;
+	font-style: normal;
+	font-weight: 600;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: var(--nz-muted);
+	white-space: nowrap;
+}
+
+#customize-controls .google_fonts_select_control .google-font-style {
+	padding-right: 24px;
+}
+
+.google_fonts_select_control .google-font-style + span {
+	position: absolute;
+	right: 8px;
+	bottom: 0;
+	font-size: 10px;
+	line-height: var(--nz-field-h);
+	color: var(--nz-muted);
+	pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Background attributes
+   -------------------------------------------------------------------------- */
+.radiushotel-background-attributes .bg-attribute {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px 8px;
+}
+
+.radiushotel-background-attributes .bg-attr-item label {
+	display: block;
+	margin-bottom: 4px;
+	font-size: 10px;
+	font-weight: 600;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: var(--nz-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Repeater / sortable list
+   -------------------------------------------------------------------------- */
+.sortable_repeater_control .sortable {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 0 0 8px;
+}
+
+.sortable_repeater_control .repeater {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 4px;
+	background: var(--nz-bg);
+	border: 1px solid var(--nz-border);
+	border-radius: var(--nz-radius);
+	transition: border-color var(--nz-ease), box-shadow var(--nz-ease);
+}
+
+.sortable_repeater_control .repeater:hover {
+	border-color: var(--nz-border-hover);
+}
+
+.sortable_repeater_control .repeater.ui-sortable-helper {
+	box-shadow: 0 6px 16px rgba(0, 0, 0, .12);
+}
+
+.sortable_repeater_control .repeater .dashicons-sort {
+	order: -1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 22px;
+	height: 26px;
+	font-size: 0;
+	color: var(--nz-muted);
+	cursor: grab;
+}
+
+/* Grip icon instead of up/down arrows */
+.sortable_repeater_control .repeater .dashicons-sort::before {
+	content: "";
+	width: 8px;
+	height: 12px;
+	background-image: radial-gradient(currentColor 1.2px, transparent 1.3px);
+	background-size: 4px 4px;
+}
+
+.sortable_repeater_control .repeater .dashicons-sort:hover {
+	color: var(--nz-text);
+}
+
+#customize-controls .sortable_repeater_control .repeater .repeater-input {
+	flex: 1;
+	min-height: 26px;
+	padding: 2px 8px;
+	border-color: transparent;
+	background: transparent;
+}
+
+#customize-controls .sortable_repeater_control .repeater .repeater-input:hover {
+	border-color: var(--nz-divider);
+}
+
+#customize-controls .sortable_repeater_control .repeater .repeater-input:focus {
+	background: var(--nz-bg);
+	border-color: var(--nz-accent);
+}
+
+.sortable_repeater_control .customize-control-sortable-repeater-delete {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 26px;
+	height: 26px;
+	color: var(--nz-muted);
+	border-radius: 3px;
+	text-decoration: none;
+	transition: all var(--nz-ease);
+}
+
+.sortable_repeater_control .customize-control-sortable-repeater-delete .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.sortable_repeater_control .customize-control-sortable-repeater-delete:hover,
+.sortable_repeater_control .customize-control-sortable-repeater-delete:focus {
+	color: var(--nz-danger);
+	background: rgba(214, 54, 56, .08);
+	box-shadow: none;
+	outline: none;
+}
+
+/* Sort-only list: items are labels, not inputs */
+#customize-controls .sortable_repeater_control.as_sort .repeater {
+	background: var(--nz-bg-soft);
+	cursor: grab;
+}
+
+#customize-controls .sortable_repeater_control.as_sort .repeater .repeater-input {
+	pointer-events: none;
+	border: 0;
+	text-transform: capitalize;
+	color: var(--nz-text);
+}
+
+#customize-controls .sortable_repeater_control .customize-control-sortable-repeater-add {
+	width: 100%;
+	border-style: dashed !important;
+}
+
+#customize-controls .sortable_repeater_control .customize-control-sortable-repeater-add::before {
+	content: "+";
+	margin-right: 6px;
+	font-size: 15px;
+	font-weight: 400;
+}
+
+/* --------------------------------------------------------------------------
+   Date & time
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control-date_time .date-time-fields {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+#customize-controls .customize-control-date_time .date-time-fields select {
+	width: auto;
+}
+
+#customize-controls .customize-control-date_time .date-time-fields input {
+	width: 56px;
+}
+
+/* --------------------------------------------------------------------------
+   TinyMCE
+   -------------------------------------------------------------------------- */
+.tinymce-control .mce-tinymce,
+.tinymce-control .wp-editor-container {
+	border: 1px solid var(--nz-border) !important;
+	border-radius: var(--nz-radius);
+	overflow: hidden;
+	box-shadow: none !important;
+}
+
+/* --------------------------------------------------------------------------
+   Gallery
+   -------------------------------------------------------------------------- */
+#customize-controls .customize-control ul.images {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 6px;
+	margin: 0 0 8px;
+}
+
+.image-list {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 150px;
+	overflow: hidden;
+	background: var(--nz-bg-soft) center / cover no-repeat;
+	border: 1px solid var(--nz-divider);
+	border-radius: var(--nz-radius);
+	cursor: pointer;
+}
+
+.image-list::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	display: none;
+	box-shadow: inset 0 0 0 2px var(--nz-accent);
+	border-radius: var(--nz-radius);
+}
+
+.image-list:hover::before {
+	display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Single accordion (legacy control)
+   -------------------------------------------------------------------------- */
+.single-accordion-toggle {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 12px;
+	font-weight: 500;
+	color: var(--nz-label);
+	cursor: pointer;
+}
+
+.accordion-icon-toggle {
+	transition: transform var(--nz-ease);
+}
+
+.single-accordion-toggle-rotate .accordion-icon-toggle {
+	transform: rotate(180deg);
+}
+
+.single-accordion {
+	display: none;
+	margin-top: 8px;
+}
+
+.single-accordion li {
+	margin-bottom: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   Upsell section
+   -------------------------------------------------------------------------- */
+#customize-theme-controls #accordion-section-upsell_section {
+	display: block !important;
+}
+
+#customize-theme-controls .upsell-section-title {
+	position: relative;
+	margin: 0;
+	padding: 0;
+	font-size: 14px;
+	border-bottom: 1px solid #ddd;
+	user-select: none;
+}
+
+#customize-theme-controls .upsell-section-title::after {
+	content: "\f345";
+	position: absolute;
+	top: 12px;
+	right: 10px;
+	font: normal 20px/1 dashicons;
+}
+
+#customize-theme-controls .upsell-section-title a {
+	display: block;
+	padding: 12px 15px 15px;
+	line-height: 21px;
+	text-decoration: none;
+}

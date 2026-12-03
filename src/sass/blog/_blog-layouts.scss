@@ -1,0 +1,544 @@
+@use '../abstract' as *;
+
+/* Blog Styles: Grid 1-3 and List 1-3
+   Markup: template-parts/blog/card.php. Patterns follow the Raw Addons Post
+   Grid layouts (grid, hover overlay, list).
+===================================*/
+
+.radiushotel-layout-card {
+    --card-radius: 14px;
+    --card-pad: 24px;
+    --card-line: color-mix(in srgb, var(--radiushotel-title-color, #111) 10%, transparent);
+    --card-muted: color-mix(in srgb, var(--radiushotel-title-color, #111) 60%, transparent);
+    margin-bottom: 30px;
+
+    .article-inner-wrapper {
+        position: relative;
+        height: 100%;
+        transition: box-shadow .35s ease, transform .35s ease, border-color .35s ease;
+    }
+
+    &.card-hover-lift .article-inner-wrapper:hover {
+        transform: translateY(-4px);
+    }
+
+    // Thumbnail
+    .post-thumbnail-wrap:not(:has(img, video, iframe, audio, .rawadd-carousel)) {
+        display: none;
+    }
+
+    // `&.blog-grid` outweighs the 20px gap from _thumbnail.scss; styles set their own.
+    &.blog-grid .post-thumbnail-wrap,
+    .post-thumbnail-wrap {
+        margin: 0;
+    }
+
+    .post-thumbnail-wrap {
+        .post-thumbnail {
+            position: relative;
+            aspect-ratio: 16 / 10;
+            border-radius: var(--card-radius);
+            overflow: hidden;
+            margin: 0;
+
+            &::before,
+            &::after {
+                display: none;
+            }
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 0;
+                transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+            }
+        }
+
+        .post-edit-link {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 3;
+        }
+    }
+
+    &:not(.single-article-content):hover .post-thumbnail-wrap img {
+        transform: scale(1.05);
+    }
+
+    .entry-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    // Featured badge + category
+    .card-eyebrow {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    .separate-meta {
+        position: relative;
+        z-index: 2;
+        margin: 0;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+
+        a {
+            color: var(--rawadd-cat-color, #{$primary_color});
+
+            &:hover {
+                color: $title_color;
+            }
+        }
+    }
+
+    .sticky-badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 10px;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        color: $white_color;
+        background: $primary_color;
+        border-radius: 100px;
+    }
+
+    .entry-header .entry-title {
+        margin: 0;
+        font-size: clamp(18px, 1.5vw, 21px);
+        font-weight: 700;
+        line-height: 1.38;
+        letter-spacing: -.015em;
+        @include line_clamp(3);
+
+        a {
+            color: $title_color;
+            transition: color .2s ease;
+
+            &:hover {
+                color: $primary_color;
+            }
+        }
+    }
+
+    &.sticky-full .entry-header .entry-title {
+        font-size: clamp(22px, 2.4vw, 30px);
+    }
+
+    .blog-post-meta {
+        position: relative;
+        z-index: 2;
+        margin-top: 12px;
+        font-size: 13px;
+        color: var(--card-muted);
+
+        ul {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 14px;
+            margin: 0;
+        }
+
+        ul li {
+            margin: 0;
+        }
+
+        .prefix {
+            margin-right: 4px;
+        }
+
+        a {
+            color: var(--card-muted);
+
+            &:hover {
+                color: $primary_color;
+            }
+        }
+
+        li.edit-link {
+            display: none;
+        }
+    }
+
+    &.meta-style-pipe .blog-post-meta ul {
+        gap: 6px 10px;
+    }
+
+    .entry-content {
+        margin-top: 12px;
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--card-muted);
+        @include line_clamp(3);
+
+        p {
+            margin: 0;
+        }
+    }
+
+    .entry-footer {
+        position: relative;
+        z-index: 2;
+        margin-top: 20px;
+    }
+}
+
+/* Grid 1 - Classic: image on top, text below, no box
+===================================*/
+.radiushotel-layout-card.radiushotel-blog-grid-1 {
+    .post-thumbnail-wrap {
+        margin-bottom: 20px;
+    }
+
+    @media (min-width: $lg) {
+        &.sticky-full .article-inner-wrapper:has(.post-thumbnail-wrap img) {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+
+            .post-thumbnail-wrap {
+                flex: 0 0 55%;
+                max-width: 55%;
+                margin-bottom: 0;
+            }
+        }
+    }
+}
+
+/* Grid 2 - Boxed: bordered card, meta pinned to the bottom
+===================================*/
+.radiushotel-layout-card.radiushotel-blog-grid-2 {
+    .article-inner-wrapper {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        background: $surface_color;
+        border: 1px solid var(--card-line);
+        border-radius: var(--card-radius);
+
+        &:hover {
+            box-shadow: 0 16px 36px -18px rgba(16, 24, 40, .12);
+        }
+    }
+
+    .post-thumbnail-wrap .post-thumbnail {
+        border-radius: 0;
+    }
+
+    .entry-wrapper {
+        flex: 1 1 auto;
+        padding: var(--card-pad);
+    }
+
+    // Meta row sits at the bottom of the card, under a divider.
+    .entry-header,
+    .entry-content,
+    .entry-footer {
+        margin-top: 0;
+        margin-bottom: 18px;
+    }
+
+    .blog-post-meta {
+        order: 4;
+        margin-top: auto;
+        padding-top: 16px;
+        border-top: 1px solid var(--card-line);
+    }
+
+    @media (min-width: $lg) {
+        &.sticky-full .article-inner-wrapper:has(.post-thumbnail-wrap img) {
+            flex-direction: row;
+
+            .post-thumbnail-wrap {
+                flex: 0 0 55%;
+                max-width: 55%;
+
+                .post-thumbnail {
+                    height: 100%;
+                    min-height: 340px;
+                    aspect-ratio: auto;
+                }
+            }
+
+            .entry-wrapper {
+                justify-content: center;
+                padding: clamp(28px, 3vw, 44px);
+            }
+        }
+    }
+}
+
+/* Grid 3 - Overlay: text over the image (Raw Addons hover layout)
+===================================*/
+.radiushotel-layout-card.radiushotel-blog-grid-3 {
+    --card-muted: rgb(255 255 255 / 80%);
+
+    .article-inner-wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        min-height: 420px;
+        overflow: hidden;
+        border-radius: var(--card-radius);
+        // Shown when a post has no featured image.
+        background-color: #1f2937;
+        isolation: isolate;
+
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+            background: linear-gradient(180deg, rgb(0 0 0 / 5%) 25%, rgb(0 0 0 / 85%) 100%);
+        }
+    }
+
+    .post-thumbnail-wrap {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+
+        .post-thumbnail {
+            height: 100%;
+            aspect-ratio: auto;
+            border-radius: 0;
+        }
+
+        .post-thumb-link {
+            display: block;
+            height: 100%;
+        }
+    }
+
+    .entry-wrapper {
+        z-index: 2;
+        padding: 28px;
+        color: $white_color;
+    }
+
+    .entry-header .entry-title a,
+    .entry-header .entry-title a:hover {
+        color: $white_color;
+    }
+
+    // Whole card opens the post; category and meta links stay clickable.
+    .card-link::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+    }
+
+    .separate-meta a {
+        display: inline-block;
+        padding: 4px 10px;
+        color: $white_color;
+        background: var(--rawadd-cat-color, #{$primary_color});
+        border-radius: 100px;
+
+        &:hover {
+            color: $white_color;
+        }
+    }
+
+    .blog-post-meta ul li a,
+    .blog-post-meta ul li.author a {
+        color: var(--card-muted);
+
+        &:hover {
+            color: $white_color;
+        }
+    }
+
+    .blog-post-meta ul li.author a {
+        font-weight: 600;
+        color: $white_color;
+    }
+
+    .blog-post-meta i {
+        color: inherit;
+    }
+
+    .entry-content {
+        @include line_clamp(2);
+    }
+
+    &.sticky-full .article-inner-wrapper {
+        min-height: 480px;
+
+        .entry-wrapper {
+            max-width: 760px;
+            padding: clamp(28px, 4vw, 48px);
+        }
+    }
+}
+
+/* List shared: image beside the text, stacked on phones
+===================================*/
+.radiushotel-layout-card.radiushotel-blog-list {
+    .article-inner-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .post-thumbnail-wrap {
+        flex: 0 0 40%;
+        max-width: 40%;
+
+        .post-thumbnail {
+            aspect-ratio: 4 / 3;
+        }
+    }
+
+    .entry-wrapper {
+        flex: 1 1 auto;
+    }
+
+    @media (max-width: 767px) {
+        .article-inner-wrapper {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 20px;
+        }
+
+        .post-thumbnail-wrap {
+            flex: none;
+            max-width: 100%;
+        }
+    }
+}
+
+/* List 1 - Classic: divider between posts
+===================================*/
+.radiushotel-layout-card.radiushotel-blog-list-1 {
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--card-line);
+
+    .post-thumbnail-wrap {
+        flex-basis: 36%;
+        max-width: 36%;
+    }
+
+    @media (max-width: 767px) {
+        .post-thumbnail-wrap {
+            max-width: 100%;
+        }
+    }
+}
+
+/* List 2 - Boxed: bordered card with the image filling its side
+===================================*/
+.radiushotel-layout-card.radiushotel-blog-list-2 {
+    .article-inner-wrapper {
+        align-items: stretch;
+        gap: 0;
+        overflow: hidden;
+        background: $surface_color;
+        border: 1px solid var(--card-line);
+        border-radius: var(--card-radius);
+
+        &:hover {
+            box-shadow: 0 16px 36px -18px rgba(16, 24, 40, .12);
+        }
+    }
+
+    .post-thumbnail-wrap .post-thumbnail {
+        height: 100%;
+        min-height: 240px;
+        aspect-ratio: auto;
+        border-radius: 0;
+
+        .post-thumb-link {
+            display: block;
+            height: 100%;
+        }
+    }
+
+    .entry-wrapper {
+        justify-content: center;
+        padding: clamp(22px, 3vw, 36px);
+    }
+
+    @media (max-width: 767px) {
+        .post-thumbnail-wrap .post-thumbnail {
+            min-height: 0;
+            aspect-ratio: 16 / 10;
+        }
+    }
+}
+
+/* List 3 - Alternating: image swaps sides, text card overlaps it
+===================================*/
+.radiushotel-layout-card.radiushotel-blog-list-3 {
+    margin-bottom: 50px;
+
+    .article-inner-wrapper {
+        gap: 0;
+    }
+
+    .post-thumbnail-wrap {
+        flex-basis: 55%;
+        max-width: 55%;
+
+        .post-thumbnail {
+            aspect-ratio: 16 / 11;
+        }
+    }
+
+    .entry-wrapper {
+        z-index: 2;
+        padding: clamp(22px, 3vw, 36px);
+        background: $surface_color;
+        border-radius: var(--card-radius);
+        box-shadow: 0 24px 48px -24px rgba(16, 24, 40, .22);
+    }
+
+    .article-inner-wrapper:has(.post-thumbnail-wrap img) .entry-wrapper {
+        margin-left: -60px;
+    }
+
+    &:nth-child(even) .article-inner-wrapper {
+        flex-direction: row-reverse;
+
+        &:has(.post-thumbnail-wrap img) .entry-wrapper {
+            margin-left: 0;
+            margin-right: -60px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &:nth-child(even) .article-inner-wrapper {
+            flex-direction: column;
+        }
+
+        .post-thumbnail-wrap {
+            max-width: 100%;
+        }
+
+        .article-inner-wrapper,
+        &:nth-child(even) .article-inner-wrapper {
+            gap: 0;
+
+            &:has(.post-thumbnail-wrap img) .entry-wrapper {
+                margin: -40px 16px 0;
+            }
+        }
+    }
+}

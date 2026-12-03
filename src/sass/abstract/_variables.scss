@@ -1,0 +1,72 @@
+//Colours
+$base_fs: 15px;
+$columns: 12;
+$gutter: 30px;
+$spacing: 20;
+$dropdown_width: 230px;
+$container_width: var(--content-width, var(--radiushotel-container-width));
+
+$sm: 576px;
+$md: 768px;
+$lg: 992px;
+$xl: 1240px;
+
+$breakpoints: ('sm': $sm, 'md': $md, 'lg': $lg, 'xl': $xl);
+
+$primary_color: var(--radiushotel-primary-color, #dd3333);
+$primary_soft: var(--radiushotel-primary-soft, #FFEEEA);
+$secondary_color: var(--radiushotel-secondary-color, #111111);
+$primary_dark: var(--radiushotel-primary-dark, #da0c0c);
+$primary_light: var(--radiushotel-primary-light, #ff3838);
+
+$body_bg_color: var(--radiushotel-body-bg-color);
+$body_color: var(--radiushotel-body-color);
+$border_color: var(--radiushotel-border-color);
+$title_color: var(--radiushotel-title-color);
+$menu_color: var(--radiushotel-menu-color);
+$rating_color: var(--radiushotel-rating-color);
+$button_color: var(--radiushotel-button-color);
+$button_text_color: var(--radiushotel-button-text-color);
+$meta_color: var(--radiushotel-meta-color);
+$meta_light: var(--radiushotel-meta-light);
+$footer_dark_color: #abb5c5;
+$gray_color: var(--radiushotel-gray);
+$gray_light: var(--radiushotel-gray-light);
+$gray_dark: var(--radiushotel-gray-dark);
+$radiushotel_gradient: var(--radiushotel-gradient-color);
+
+$body_rgb: var(--radiushotel-body-rgb);
+$title_rgb: var(--radiushotel-title-rgb);
+$primary_rgb: var(--radiushotel-primary-rgb);
+$secondary_rgb: var(--radiushotel-secondary-rgb);
+$category_color: var(--radiushotel-cat-color, $primary_color);
+
+// Cards, menus, panels: white in light mode, the dark palette's surface in dark mode.
+$surface_color: var(--radiushotel-surface, #FFFFFF);
+$white_color: #FFFFFF;
+$black_color: #000000;
+$meta_overlay_color: #CBCBCB;
+$footer_bg_color: #00081B;
+$footer_border_color: #323748;
+
+//These are calculative value so no need to use var() mixin for the variables
+$site_radius: --radiushotel-radius;
+$btn_radius: --radiushotel-btn-radius;
+
+//nav drawer width
+$nav_drawer_width: 400px;
+
+
+//Custom Layout
+$sidebar_width: 320px;
+$custom_gutter: 50px;
+
+//Header
+$dropdown_width: 230px;
+$transparent_menu_color: var(--radiushotel-tr-menu);
+$transparent_menu_hover: var(--radiushotel-tr-menu-hover);
+
+
+$base_font: var(--radiushotel-body-font, 'Urbanist'), sans-serif;
+$heading_font: var(--radiushotel-heading-font, 'Urbanist'), sans-serif;
+$menu_font: var(--radiushotel-menu-font, 'Urbanist'), sans-serif;

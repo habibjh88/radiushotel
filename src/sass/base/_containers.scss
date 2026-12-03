@@ -1,0 +1,33 @@
+@use '../abstract' as *;
+.container,
+.container-fluid,
+.container-narrow {
+	box-sizing: border-box;
+	width: 100%;
+	margin-right: auto;
+	margin-left: auto;
+	padding-right: calc($gutter / 2);
+	padding-left: calc($gutter / 2);
+	@include clearfix;
+}
+
+.container-fluid,
+.container-fluid {
+	max-width: 100%;
+}
+
+@each $breakpoint, $val in $breakpoints {
+	@media (min-width: $val) {
+		.container {
+			max-width: $val;
+		}
+	}
+}
+
+@media (min-width: 1200px) {
+	// The content width plus the gutter, so content lines up with Elementor's
+	// boxed containers (header, footer), which also treat the width as content.
+	.container {
+		max-width: calc(#{$container_width} + #{$gutter});
+	}
+}
